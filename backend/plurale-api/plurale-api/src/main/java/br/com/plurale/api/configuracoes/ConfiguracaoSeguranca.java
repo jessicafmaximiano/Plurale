@@ -32,14 +32,17 @@ public class ConfiguracaoSeguranca {
         return new BCryptPasswordEncoder();
     }
 
-    // Configuração CORS para permitir a comunicação com o React
+    // Configuração CORS para React local e publicado
     @Bean
     public CorsConfigurationSource corsConfigurationSource() {
 
         CorsConfiguration configuracao = new CorsConfiguration();
 
         configuracao.setAllowedOrigins(
-                List.of("http://localhost:5173")
+                List.of(
+                        "http://localhost:5173",
+                        "https://plurale.vercel.app"
+                )
         );
 
         configuracao.setAllowedMethods(
@@ -104,7 +107,6 @@ public class ConfiguracaoSeguranca {
                     "/api/recuperacao-senha/redefinir"
                 ).permitAll()
 
-                
                 .requestMatchers(
                     HttpMethod.GET,
                     "/api/status",
