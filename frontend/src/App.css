@@ -1,0 +1,273 @@
+/* ============================================
+   PLURALÊ — NEON PLAYGROUND
+   ESTRUTURA GLOBAL DA APLICAÇÃO
+============================================ */
+
+
+/* ============================================
+   1. ESTRUTURA PRINCIPAL
+============================================ */
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+.aplicacao {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  overflow-x: clip;
+}
+
+.conteudo-principal {
+  flex: 1;
+  width: 100%;
+}
+
+
+/* ============================================
+   2. CONTAINER GLOBAL
+============================================ */
+
+.container {
+  width: 100%;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 28px;
+}
+
+
+/* ============================================
+   3. BOTÕES GLOBAIS
+============================================ */
+
+.botao {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  min-height: 48px;
+  padding: 13px 25px;
+
+  border: 2px solid transparent;
+  border-radius: var(--raio-pequeno);
+
+  font-family: var(--fonte-textos);
+  font-size: 0.95rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+
+  text-align: center;
+  text-decoration: none;
+
+  transition:
+    transform var(--transicao-padrao),
+    box-shadow var(--transicao-padrao),
+    background var(--transicao-padrao),
+    color var(--transicao-padrao),
+    border-color var(--transicao-padrao);
+}
+
+.botao:hover {
+  transform: translateY(-3px);
+}
+
+.botao:active {
+  transform: translateY(0) scale(0.97);
+}
+
+
+/* BOTÃO PRINCIPAL */
+
+.botao-principal {
+  background: var(--cor-pink);
+  color: var(--cor-uva);
+
+  box-shadow: 4px 4px 0 var(--cor-uva);
+}
+
+.botao-principal:hover {
+  background: var(--cor-lima);
+  color: var(--cor-uva);
+
+  box-shadow: 6px 6px 0 var(--cor-uva);
+}
+
+
+/* BOTÃO SECUNDÁRIO */
+
+.botao-secundario {
+  background: var(--cor-roxo-neon);
+  color: var(--cor-branco);
+
+  box-shadow: 4px 4px 0 var(--cor-uva);
+}
+
+.botao-secundario:hover {
+  background: var(--cor-uva);
+  color: var(--cor-branco);
+
+  box-shadow: 6px 6px 0 var(--cor-pink);
+}
+
+
+/* BOTÃO CONTORNADO */
+
+.botao-contorno {
+  background: transparent;
+  color: var(--cor-uva);
+
+  border: 2px solid var(--cor-uva);
+}
+
+.botao-contorno:hover {
+  background: var(--cor-uva);
+  color: var(--cor-branco);
+}
+
+
+/* ============================================
+   4. CARDS GLOBAIS
+============================================ */
+
+.card {
+  background: var(--cor-branco);
+  border: 2px solid var(--cor-uva);
+  border-radius: var(--raio-medio);
+
+  box-shadow: 5px 5px 0 var(--cor-uva);
+
+  transition:
+    transform var(--transicao-padrao),
+    box-shadow var(--transicao-padrao);
+}
+
+.card:hover {
+  transform: translate(-2px, -4px);
+  box-shadow: 8px 8px 0 var(--cor-uva);
+}
+
+
+/* ============================================
+   5. ETIQUETAS E DESTAQUES
+============================================ */
+
+.etiqueta-neon {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  width: fit-content;
+  padding: 8px 14px;
+
+  border: 1.5px solid var(--cor-uva);
+  border-radius: var(--raio-circular);
+
+  background: var(--cor-lima);
+  color: var(--cor-uva);
+
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+
+/* ============================================
+   6. CAMPOS GLOBAIS
+============================================ */
+
+input,
+textarea,
+select {
+  width: 100%;
+  min-height: 46px;
+
+  border: 2px solid var(--cor-borda);
+  border-radius: var(--raio-pequeno);
+
+  background: var(--cor-branco);
+  color: var(--cor-texto);
+
+  padding: 12px 15px;
+
+  transition:
+    border-color var(--transicao-padrao),
+    box-shadow var(--transicao-padrao);
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  border-color: var(--cor-roxo-neon);
+  box-shadow: 0 0 0 4px rgba(168, 85, 247, 0.12);
+  outline: none;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #A49AAE;
+}
+
+textarea {
+  resize: vertical;
+}
+
+
+/* ============================================
+   7. MENSAGENS DE FEEDBACK
+============================================ */
+
+.mensagem-sucesso {
+  padding: 14px 18px;
+  border: 2px solid var(--cor-menta);
+  border-radius: var(--raio-pequeno);
+
+  background: var(--cor-fundo-menta);
+  color: var(--cor-uva);
+}
+
+.mensagem-erro {
+  padding: 14px 18px;
+  border: 2px solid var(--cor-pink);
+  border-radius: var(--raio-pequeno);
+
+  background: var(--cor-fundo-pink);
+  color: var(--cor-uva);
+}
+
+
+/* ============================================
+   8. RESPONSIVIDADE
+============================================ */
+
+@media (max-width: 1024px) {
+  .container {
+    max-width: 100%;
+    padding: 0 24px;
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 0 18px;
+  }
+
+  .botao {
+    min-height: 44px;
+    padding: 11px 19px;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  .botao {
+    padding: 11px 16px;
+  }
+}

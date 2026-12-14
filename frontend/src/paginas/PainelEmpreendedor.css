@@ -1,0 +1,440 @@
+
+/* =====================================================
+   PLURALÊ — PAINEL DO EMPREENDEDOR
+   IDENTIDADE VISUAL: NEON PLAYGROUND
+===================================================== */
+
+
+/* =====================================================
+   1. CONFIGURAÇÕES GERAIS
+===================================================== */
+
+.pagina-painel {
+  width: 100%;
+  min-height: calc(100vh - 80px);
+  overflow: hidden;
+  padding: 65px 7% 90px;
+  background: #FFF8F3;
+  color: #392D45;
+  font-family: var(--fonte-textos, 'Inter', sans-serif);
+}
+
+.pagina-painel h1,
+.pagina-painel h2,
+.pagina-painel h3 {
+  font-family: var(--fonte-titulos, 'Space Grotesk', sans-serif);
+  color: #392052;
+}
+
+
+/* =====================================================
+   2. CABEÇALHO DO PAINEL
+===================================================== */
+
+.cabecalho-painel {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  margin-bottom: 35px;
+  padding: 40px;
+  border: 2px solid #392052;
+  border-radius: 22px;
+  background:
+    radial-gradient(
+      circle at 95% 10%,
+      rgba(255, 79, 135, 0.18),
+      transparent 25%
+    ),
+    #F3E9FF;
+  box-shadow: 7px 7px 0 #392052;
+}
+
+.etiqueta-painel {
+  display: inline-block;
+  margin-bottom: 17px;
+  padding: 9px 14px;
+  border: 1.5px solid #392052;
+  border-radius: 50px;
+  background: #E8FF63;
+  color: #392052;
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.cabecalho-painel h1 {
+  margin: 0 0 13px;
+  color: #392052;
+  font-size: clamp(34px, 4vw, 48px);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -1.8px;
+}
+
+.cabecalho-painel p {
+  max-width: 570px;
+  margin: 0;
+  color: #65586E;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+
+/* =====================================================
+   3. BOTÃO SAIR DA CONTA
+===================================================== */
+
+.botao-sair {
+  flex-shrink: 0;
+  min-height: 46px;
+  padding: 12px 22px;
+  border: 2px solid #392052;
+  border-radius: 12px;
+  background: #FF4F87;
+  color: #392052;
+  font-family: var(--fonte-textos, 'Inter', sans-serif);
+  font-size: 13px;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 4px 4px 0 #392052;
+  transition:
+    transform 0.25s ease,
+    background 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.botao-sair:hover {
+  transform: translate(-2px, -3px);
+  background: #E8FF63;
+  box-shadow: 6px 6px 0 #392052;
+}
+
+
+/* =====================================================
+   4. BOAS-VINDAS
+===================================================== */
+
+.boas-vindas-painel {
+  position: relative;
+  overflow: hidden;
+  margin-bottom: 45px;
+  padding: 35px 40px;
+  border: 2px solid #392052;
+  border-radius: 18px;
+  background:
+    radial-gradient(
+      circle at 95% 20%,
+      rgba(72, 220, 192, 0.25),
+      transparent 25%
+    ),
+    #392052;
+  box-shadow: 6px 6px 0 #A855F7;
+}
+
+.boas-vindas-painel::after {
+  content: "✳";
+  position: absolute;
+  top: -30px;
+  right: 35px;
+  color: rgba(232, 255, 99, 0.15);
+  font-size: 130px;
+  pointer-events: none;
+}
+
+.boas-vindas-painel h2 {
+  position: relative;
+  z-index: 1;
+  margin: 0 0 12px;
+  color: #E8FF63;
+  font-size: clamp(25px, 3vw, 34px);
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.boas-vindas-painel p {
+  position: relative;
+  z-index: 1;
+  max-width: 750px;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.88);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+
+/* =====================================================
+   5. GRADE DE FUNCIONALIDADES
+===================================================== */
+
+.grade-painel {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+
+/* =====================================================
+   6. CARDS
+===================================================== */
+
+.card-painel {
+  position: relative;
+  min-width: 0;
+  min-height: 285px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 27px;
+  border: 2px solid #392052;
+  border-radius: 18px;
+  background: #FFFFFF;
+  box-shadow: 6px 6px 0 #392052;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.card-painel::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 9px;
+  background: #A855F7;
+}
+
+.card-painel:nth-child(1) {
+  background: #FFD3E1;
+}
+
+.card-painel:nth-child(1)::before {
+  background: #FF4F87;
+}
+
+.card-painel:nth-child(2) {
+  background: #DCC2FF;
+}
+
+.card-painel:nth-child(2)::before {
+  background: #A855F7;
+}
+
+.card-painel:nth-child(3) {
+  background: #C5F7E9;
+}
+
+.card-painel:nth-child(3)::before {
+  background: #48DCC0;
+}
+
+.card-painel:hover {
+  transform: translate(-4px, -5px);
+  box-shadow: 10px 10px 0 #392052;
+}
+
+
+/* ÍCONES */
+
+.icone-painel {
+  width: 58px;
+  height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 8px 0 20px;
+  border: 2px solid #392052;
+  border-radius: 16px;
+  background: #FFFFFF;
+  color: #392052;
+  font-size: 30px;
+  box-shadow: 4px 4px 0 #392052;
+  transition: transform 0.25s ease;
+}
+
+.card-painel:hover .icone-painel {
+  transform: rotate(-7deg) scale(1.05);
+}
+
+
+/* TEXTOS DOS CARDS */
+
+.card-painel h3 {
+  margin: 0 0 12px;
+  color: #392052;
+  font-size: 21px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+
+.card-painel p {
+  margin: 0 0 22px;
+  color: #65586E;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+
+/* =====================================================
+   7. BOTÃO GERENCIAR NEGÓCIOS
+===================================================== */
+
+.botao-gerenciar-negocios {
+  width: 100%;
+  min-height: 46px;
+  margin-top: auto;
+  padding: 11px 15px;
+  border: 2px solid #392052;
+  border-radius: 11px;
+  background: #FF4F87;
+  color: #392052;
+  font-family: var(--fonte-textos, 'Inter', sans-serif);
+  font-size: 12px;
+  font-weight: 900;
+  cursor: pointer;
+  box-shadow: 4px 4px 0 #392052;
+  transition:
+    transform 0.25s ease,
+    background 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.botao-gerenciar-negocios:hover {
+  transform: translate(-2px, -3px);
+  background: #E8FF63;
+  box-shadow: 6px 6px 0 #392052;
+}
+
+
+/* =====================================================
+   8. STATUS — EM DESENVOLVIMENTO
+===================================================== */
+
+.status-painel {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: auto;
+  padding: 9px 12px;
+  border: 1.5px solid #392052;
+  border-radius: 50px;
+  background: #FFF0B8;
+  color: #392052;
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: 0.4px;
+}
+
+.status-painel::before {
+  content: "✳";
+  color: #A855F7;
+  font-size: 13px;
+}
+
+
+/* =====================================================
+   9. RESPONSIVIDADE — NOTEBOOKS E TABLETS
+===================================================== */
+
+@media (max-width: 950px) {
+
+  .pagina-painel {
+    padding: 55px 5% 75px;
+  }
+
+  .grade-painel {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .card-painel {
+    min-height: 270px;
+  }
+}
+
+
+/* =====================================================
+   10. RESPONSIVIDADE — CELULARES
+===================================================== */
+
+@media (max-width: 650px) {
+
+  .pagina-painel {
+    padding: 35px 20px 60px;
+  }
+
+  .cabecalho-painel {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 22px;
+    padding: 27px 23px;
+    border-radius: 17px;
+    box-shadow: 5px 5px 0 #392052;
+  }
+
+  .cabecalho-painel h1 {
+    font-size: 34px;
+  }
+
+  .cabecalho-painel p {
+    font-size: 13px;
+  }
+
+  .botao-sair {
+    width: 100%;
+  }
+
+  .boas-vindas-painel {
+    padding: 28px 24px;
+    margin-bottom: 35px;
+    box-shadow: 5px 5px 0 #A855F7;
+  }
+
+  .boas-vindas-painel h2 {
+    font-size: 26px;
+  }
+
+  .boas-vindas-painel p {
+    font-size: 13px;
+  }
+
+  .grade-painel {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .card-painel {
+    min-height: 250px;
+    padding: 24px;
+    box-shadow: 5px 5px 0 #392052;
+  }
+
+  .card-painel h3 {
+    font-size: 20px;
+  }
+
+  .botao-gerenciar-negocios {
+    min-height: 48px;
+  }
+}
+
+
+/* =====================================================
+   11. ACESSIBILIDADE — MOVIMENTO REDUZIDO
+===================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .pagina-painel *,
+  .pagina-painel *::before,
+  .pagina-painel *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

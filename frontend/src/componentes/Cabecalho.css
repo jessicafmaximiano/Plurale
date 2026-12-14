@@ -1,0 +1,210 @@
+/* ========================================
+   PLURALÊ — CABEÇALHO NEON PLAYGROUND
+======================================== */
+
+.cabecalho {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+  background: #392052;
+  border-bottom: 3px solid #E8FF63;
+  box-shadow: 0 6px 25px rgba(36, 19, 49, 0.2);
+}
+
+.cabecalho *,
+.cabecalho *::before,
+.cabecalho *::after {
+  box-sizing: border-box;
+}
+
+.cabecalho-conteudo {
+  width: min(1240px, calc(100% - 48px));
+  min-height: 82px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+/* LOGOTIPO */
+
+.cabecalho .logotipo {
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 7px;
+  color: #FFF8F3;
+  text-decoration: none;
+}
+
+.logotipo-nome {
+  color: #FFF8F3;
+  font-family: var(--fonte-titulos, 'Space Grotesk', sans-serif);
+  font-size: 36px;
+  font-weight: 900;
+  line-height: 0.9;
+  letter-spacing: -2px;
+}
+
+.logotipo-nome span {
+  color: #FF4F87;
+}
+
+.logotipo-descricao {
+  color: #DCCDE8;
+  font-family: var(--fonte-textos, 'Inter', sans-serif);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+/* MENU */
+
+.cabecalho .menu {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+
+.cabecalho .link-menu {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 11px 13px;
+  border-radius: 7px;
+  color: #F8F0FC;
+  font-family: var(--fonte-textos, 'Inter', sans-serif);
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color 0.2s ease, background 0.2s ease, transform 0.2s ease;
+}
+
+.cabecalho .link-menu:hover {
+  color: #E8FF63;
+  background: rgba(255, 255, 255, 0.09);
+  transform: translateY(-2px);
+}
+
+.cabecalho .link-menu.ativo {
+  color: #E8FF63;
+  background: rgba(232, 255, 99, 0.12);
+}
+
+/* AÇÕES DO CABEÇALHO */
+
+.acoes-cabecalho {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.acoes-cabecalho .botao-cabecalho {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 45px;
+  padding: 11px 18px;
+  border: 2px solid #E8FF63;
+  border-radius: 8px;
+  color: #392052;
+  background: #E8FF63;
+  box-shadow: 4px 4px 0 #A855F7;
+  font-family: var(--fonte-textos, 'Inter', sans-serif);
+  font-size: 12px;
+  font-weight: 900;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.acoes-cabecalho .botao-cabecalho:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 7px 7px 0 #A855F7;
+}
+
+/* ACESSIBILIDADE */
+
+.cabecalho a:focus-visible {
+  outline: 3px solid #48DCC0;
+  outline-offset: 4px;
+}
+
+/* TABLETS */
+
+@media (max-width: 1000px) {
+  .cabecalho-conteudo {
+    flex-wrap: wrap;
+    padding-top: 14px;
+    padding-bottom: 14px;
+    gap: 12px 20px;
+  }
+
+  .cabecalho .menu {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+  }
+
+  .acoes-cabecalho {
+    margin-left: auto;
+  }
+}
+
+/* CELULARES */
+
+@media (max-width: 600px) {
+  .cabecalho-conteudo {
+    width: calc(100% - 28px);
+    gap: 12px;
+  }
+
+  .logotipo-nome {
+    font-size: 31px;
+  }
+
+  .logotipo-descricao {
+    max-width: 190px;
+    font-size: 8px;
+  }
+
+  .cabecalho .link-menu {
+    padding: 9px 10px;
+    font-size: 11px;
+  }
+
+  .cabecalho .menu {
+    justify-content: flex-start;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding: 5px 0;
+    scrollbar-width: none;
+  }
+
+  .cabecalho .menu::-webkit-scrollbar {
+    display: none;
+  }
+
+  .acoes-cabecalho {
+    gap: 7px;
+  }
+
+  .acoes-cabecalho .link-menu {
+    padding: 8px;
+    font-size: 11px;
+  }
+
+  .acoes-cabecalho .botao-cabecalho {
+    min-height: 38px;
+    padding: 8px 10px;
+    font-size: 10px;
+  }
+}

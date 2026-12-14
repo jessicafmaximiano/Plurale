@@ -1,0 +1,299 @@
+/* =====================================================
+   PLURALÊ — MINHA CONTA
+===================================================== */
+
+.pagina-minha-conta {
+  width: 100%;
+  min-height: calc(100vh - 80px);
+  padding: 65px 7% 90px;
+  background: #FFF8F3;
+  color: #392D45;
+  font-family: var(--fonte-textos, 'Inter', sans-serif);
+}
+
+.pagina-minha-conta h1,
+.pagina-minha-conta h2 {
+  font-family: var(--fonte-titulos, 'Space Grotesk', sans-serif);
+  color: #392052;
+}
+
+/* CABEÇALHO */
+
+.cabecalho-minha-conta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  margin-bottom: 35px;
+  padding: 40px;
+  border: 2px solid #392052;
+  border-radius: 22px;
+  background:
+    radial-gradient(
+      circle at 95% 10%,
+      rgba(255, 79, 135, 0.18),
+      transparent 25%
+    ),
+    #F3E9FF;
+  box-shadow: 7px 7px 0 #392052;
+}
+
+.etiqueta-minha-conta {
+  display: inline-block;
+  margin-bottom: 17px;
+  padding: 9px 14px;
+  border: 1.5px solid #392052;
+  border-radius: 50px;
+  background: #E8FF63;
+  color: #392052;
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: 1.5px;
+}
+
+.cabecalho-minha-conta h1 {
+  margin: 0 0 13px;
+  font-size: clamp(34px, 4vw, 48px);
+  font-weight: 800;
+  letter-spacing: -1.8px;
+}
+
+.cabecalho-minha-conta p {
+  max-width: 570px;
+  margin: 0;
+  color: #65586E;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* BOTÕES */
+
+.botao-voltar-conta,
+.botao-salvar-conta,
+.botao-alterar-senha {
+  min-height: 46px;
+  padding: 12px 22px;
+  border: 2px solid #392052;
+  border-radius: 12px;
+  background: #FF4F87;
+  color: #392052;
+  font-family: var(--fonte-textos, 'Inter', sans-serif);
+  font-size: 13px;
+  font-weight: 900;
+  cursor: pointer;
+  box-shadow: 4px 4px 0 #392052;
+  transition: 0.25s ease;
+}
+
+.botao-voltar-conta:hover,
+.botao-salvar-conta:hover,
+.botao-alterar-senha:hover {
+  transform: translate(-2px, -3px);
+  background: #E8FF63;
+  box-shadow: 6px 6px 0 #392052;
+}
+
+.botao-salvar-conta:disabled,
+.botao-alterar-senha:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* MENSAGENS */
+
+.mensagem-conta {
+  margin-bottom: 28px;
+  padding: 16px 20px;
+  border: 2px solid #392052;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.6;
+}
+
+.mensagem-conta.sucesso {
+  background: #C5F7E9;
+  color: #245B4D;
+}
+
+.mensagem-conta.erro {
+  background: #FFD3E1;
+  color: #7A2445;
+}
+
+.mensagem-carregamento {
+  padding: 40px;
+  text-align: center;
+  font-weight: 700;
+}
+
+/* CONTEÚDO */
+
+.conteudo-minha-conta {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.card-minha-conta {
+  min-width: 0;
+  padding: 30px;
+  border: 2px solid #392052;
+  border-radius: 18px;
+  background: #FFFFFF;
+  box-shadow: 6px 6px 0 #392052;
+}
+
+.dados-conta {
+  background: #FFD3E1;
+}
+
+.senha-conta {
+  background: #DCC2FF;
+}
+
+.titulo-card-conta {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  margin-bottom: 28px;
+}
+
+.icone-conta {
+  width: 55px;
+  height: 55px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #392052;
+  border-radius: 15px;
+  background: #FFFFFF;
+  font-size: 27px;
+  box-shadow: 4px 4px 0 #392052;
+}
+
+.titulo-card-conta h2 {
+  margin: 0 0 6px;
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.titulo-card-conta p {
+  margin: 0;
+  color: #65586E;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* FORMULÁRIOS */
+
+.card-minha-conta form {
+  display: flex;
+  flex-direction: column;
+  gap: 19px;
+}
+
+.campo-conta {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.campo-conta label {
+  color: #392052;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.campo-conta input {
+  width: 100%;
+  min-height: 47px;
+  padding: 12px 14px;
+  border: 1.5px solid #392052;
+  border-radius: 10px;
+  outline: none;
+  background: #FFFFFF;
+  color: #392052;
+  font-family: var(--fonte-textos, 'Inter', sans-serif);
+  font-size: 13px;
+}
+
+.campo-conta input:focus {
+  border-color: #A855F7;
+  box-shadow: 0 0 0 3px rgba(168, 85, 247, 0.2);
+}
+
+.campo-conta input:disabled {
+  background: #F0EAF3;
+  color: #65586E;
+  cursor: not-allowed;
+}
+
+.botao-salvar-conta,
+.botao-alterar-senha {
+  width: 100%;
+  margin-top: 7px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 950px) {
+  .pagina-minha-conta {
+    padding: 55px 5% 75px;
+  }
+
+  .conteudo-minha-conta {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 650px) {
+  .pagina-minha-conta {
+    padding: 35px 20px 60px;
+  }
+
+  .cabecalho-minha-conta {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 22px;
+    padding: 27px 23px;
+    border-radius: 17px;
+    box-shadow: 5px 5px 0 #392052;
+  }
+
+  .cabecalho-minha-conta h1 {
+    font-size: 34px;
+  }
+
+  .cabecalho-minha-conta p {
+    font-size: 13px;
+  }
+
+  .botao-voltar-conta {
+    width: 100%;
+  }
+
+  .card-minha-conta {
+    padding: 24px;
+    box-shadow: 5px 5px 0 #392052;
+  }
+
+  .titulo-card-conta h2 {
+    font-size: 20px;
+  }
+}
+
+/* ACESSIBILIDADE */
+
+@media (prefers-reduced-motion: reduce) {
+  .pagina-minha-conta *,
+  .pagina-minha-conta *::before,
+  .pagina-minha-conta *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

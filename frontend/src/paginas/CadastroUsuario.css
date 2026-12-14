@@ -1,0 +1,582 @@
+/* ========================================
+   PLURALÊ — CADASTRO DE USUÁRIO
+   IDENTIDADE NEON PLAYGROUND
+======================================== */
+
+.cadastro-usuario {
+  min-height: 75vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 65px 6%;
+  background-color: #FFF8F3;
+  font-family: 'Inter', sans-serif;
+  overflow: hidden;
+}
+
+.cadastro-usuario-layout {
+  position: relative;
+  width: 100%;
+  max-width: 1180px;
+  display: grid;
+  grid-template-columns: 1fr 0.9fr;
+  align-items: stretch;
+  gap: 55px;
+}
+
+/* ========================================
+   PAINEL DE BOAS-VINDAS
+======================================== */
+
+.cadastro-boas-vindas {
+  position: relative;
+  min-height: 680px;
+  display: flex;
+  align-items: center;
+  padding: 48px 38px;
+  overflow: hidden;
+  border: 2px solid #392052;
+  border-radius: 28px;
+  background-color: #392052;
+  color: #FFFFFF;
+  box-shadow: 8px 8px 0 #392052;
+}
+
+.boas-vindas-conteudo {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+}
+
+/* Etiqueta */
+
+.boas-vindas-etiqueta {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 10px 15px;
+  border: 1.5px solid #FFFFFF;
+  border-radius: 30px;
+  background-color: #E8FF63;
+  color: #392052;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+}
+
+.ponto-cadastro {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: #FF4F87;
+}
+
+/* Título */
+
+.boas-vindas-conteudo h1 {
+  margin: 30px 0 20px;
+  color: #FFFFFF;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(36px, 4vw, 53px);
+  font-weight: 800;
+  line-height: 1.12;
+  letter-spacing: -1.8px;
+}
+
+.boas-vindas-conteudo h1 span {
+  color: #E8FF63;
+  text-decoration: underline;
+  text-decoration-color: #FF4F87;
+  text-decoration-thickness: 6px;
+  text-underline-offset: 6px;
+}
+
+.boas-vindas-conteudo > p {
+  max-width: 420px;
+  margin: 0;
+  color: #E9DFF1;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* ========================================
+   ILUSTRAÇÃO DECORATIVA
+======================================== */
+
+.boas-vindas-ilustracao {
+  position: relative;
+  width: 100%;
+  max-width: 410px;
+  height: 225px;
+  margin: 32px auto 25px;
+}
+
+.ilustracao-centro {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 145px;
+  height: 145px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 5px solid #392052;
+  border-radius: 50%;
+  background-color: #A855F7;
+  color: #FFFFFF;
+  box-shadow: 5px 5px 0 #E8FF63;
+  transform: translate(-50%, -50%) rotate(-8deg);
+}
+
+.ilustracao-centro span {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.ilustracao-centro strong {
+  color: #E8FF63;
+  font-size: 30px;
+}
+
+.ilustracao-cartao {
+  position: absolute;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  width: 108px;
+  height: 88px;
+  border: 2px solid #392052;
+  border-radius: 16px;
+  color: #392052;
+  box-shadow: 4px 4px 0 #392052;
+}
+
+.ilustracao-cartao span {
+  font-size: 27px;
+}
+
+.ilustracao-cartao strong {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.cartao-amarelo {
+  top: 5px;
+  left: 5px;
+  background-color: #E8FF63;
+  transform: rotate(-12deg);
+}
+
+.cartao-turquesa {
+  top: 10px;
+  right: 0;
+  background-color: #48DCC0;
+  transform: rotate(10deg);
+}
+
+.cartao-coral {
+  bottom: 0;
+  left: 50%;
+  background-color: #FF4F87;
+  transform: translateX(-50%) rotate(-5deg);
+}
+
+/* Frase inferior */
+
+.boas-vindas-frase {
+  width: fit-content;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 16px;
+  border: 1.5px solid rgba(255,255,255,0.6);
+  border-radius: 12px;
+  background-color: rgba(255,255,255,0.08);
+  color: #FFFFFF;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.boas-vindas-frase span {
+  font-size: 19px;
+}
+
+/* Formas decorativas */
+
+.decoracao {
+  position: absolute;
+  pointer-events: none;
+}
+
+.decoracao-bola {
+  width: 150px;
+  height: 150px;
+  top: -55px;
+  right: -50px;
+  border: 22px solid rgba(232,255,99,0.35);
+  border-radius: 50%;
+}
+
+.decoracao-estrela {
+  top: 12%;
+  right: 17%;
+  color: #E8FF63;
+  font-size: 35px;
+  animation: flutuar-cadastro 4s ease-in-out infinite;
+}
+
+.decoracao-coracao {
+  right: 12%;
+  bottom: 17%;
+  color: #FF4F87;
+  font-size: 32px;
+  transform: rotate(-15deg);
+}
+
+.decoracao-circulo {
+  width: 65px;
+  height: 65px;
+  bottom: -20px;
+  left: 12%;
+  border: 10px solid rgba(72,220,192,0.6);
+  border-radius: 50%;
+}
+
+@keyframes flutuar-cadastro {
+  0%, 100% {
+    transform: translateY(0) rotate(0);
+  }
+
+  50% {
+    transform: translateY(-10px) rotate(12deg);
+  }
+}
+
+/* ========================================
+   ÁREA DO FORMULÁRIO
+======================================== */
+
+.cadastro-formulario-usuario {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 42px;
+  border: 2px solid #392052;
+  border-radius: 28px;
+  background-color: #FFFFFF;
+  box-shadow: 8px 8px 0 #392052;
+}
+
+.cadastro-usuario-conteudo {
+  width: 100%;
+  max-width: 420px;
+}
+
+/* Ícone */
+
+.formulario-icone {
+  width: 56px;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 18px;
+  border: 2px solid #392052;
+  border-radius: 16px;
+  background-color: #E8FF63;
+  box-shadow: 3px 3px 0 #392052;
+  transform: rotate(-5deg);
+}
+
+.formulario-icone span {
+  font-size: 27px;
+}
+
+/* Título */
+
+.formulario-etiqueta {
+  display: inline-block;
+  margin-bottom: 8px;
+  color: #A855F7;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.cadastro-usuario-conteudo h2 {
+  margin: 0 0 10px;
+  color: #392052;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 32px;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.formulario-descricao {
+  margin: 0 0 25px;
+  color: #766B7E;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* ========================================
+   CAMPOS DO FORMULÁRIO
+======================================== */
+
+.cadastro-usuario-conteudo form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.campo-cadastro {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.campo-cadastro label {
+  color: #392052;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.campo-cadastro input {
+  width: 100%;
+  min-height: 47px;
+  box-sizing: border-box;
+  padding: 12px 15px;
+  border: 2px solid #DCCFE5;
+  border-radius: 11px;
+  outline: none;
+  background-color: #FFFCFA;
+  color: #392052;
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.campo-cadastro input::placeholder {
+  color: #A79BAE;
+}
+
+.campo-cadastro input:hover {
+  border-color: #A855F7;
+}
+
+.campo-cadastro input:focus {
+  border-color: #A855F7;
+  background-color: #FFFFFF;
+  box-shadow: 3px 3px 0 rgba(168,85,247,0.2);
+}
+
+/* ========================================
+   BOTÃO
+======================================== */
+
+.cadastro-usuario-conteudo form button {
+  width: 100%;
+  min-height: 52px;
+  margin-top: 6px;
+  padding: 14px 20px;
+  border: 2px solid #392052;
+  border-radius: 12px;
+  background-color: #FF4F87;
+  color: #392052;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 14px;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 4px 4px 0 #392052;
+  transition: transform 0.2s, box-shadow 0.2s, background-color 0.2s;
+}
+
+.cadastro-usuario-conteudo form button:hover:not(:disabled) {
+  background-color: #E8FF63;
+  box-shadow: 2px 2px 0 #392052;
+  transform: translate(2px, 2px);
+}
+
+.cadastro-usuario-conteudo form button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: 4px 4px 0 #392052;
+}
+
+/* ========================================
+   MENSAGENS
+======================================== */
+
+.mensagem-cadastro {
+  margin: 0;
+  padding: 12px;
+  border: 1.5px solid;
+  border-radius: 11px;
+  font-size: 12px;
+  line-height: 1.6;
+  text-align: center;
+}
+
+.mensagem-cadastro.sucesso {
+  border-color: #48DCC0;
+  background-color: #E5F8F2;
+  color: #176B4A;
+}
+
+.mensagem-cadastro.erro {
+  border-color: #FF4F87;
+  background-color: #FFF0F3;
+  color: #A12626;
+}
+
+/* ========================================
+   LOGIN
+======================================== */
+
+.texto-login {
+  margin: 23px 0 0;
+  color: #766B7E;
+  font-size: 12px;
+  text-align: center;
+}
+
+.texto-login a {
+  color: #A855F7;
+  font-weight: 800;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.texto-login a:hover {
+  color: #FF4F87;
+  text-decoration: underline;
+}
+
+/* ========================================
+   RESPONSIVIDADE
+======================================== */
+
+@media (max-width: 950px) {
+  .cadastro-usuario {
+    padding: 45px 5%;
+  }
+
+  .cadastro-usuario-layout {
+    max-width: 650px;
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .cadastro-boas-vindas {
+    min-height: 590px;
+    padding: 45px 38px;
+  }
+
+  .boas-vindas-conteudo h1 {
+    font-size: 46px;
+  }
+
+  .boas-vindas-ilustracao {
+    max-width: 380px;
+  }
+
+  .cadastro-formulario-usuario {
+    padding: 42px 38px;
+  }
+}
+
+@media (max-width: 520px) {
+  .cadastro-usuario {
+    padding: 30px 18px 45px;
+  }
+
+  .cadastro-usuario-layout {
+    gap: 25px;
+  }
+
+  .cadastro-boas-vindas {
+    min-height: 510px;
+    padding: 32px 23px;
+    border-radius: 22px;
+    box-shadow: 6px 6px 0 #392052;
+  }
+
+  .boas-vindas-conteudo h1 {
+    margin-top: 23px;
+    font-size: 36px;
+    letter-spacing: -1.3px;
+  }
+
+  .boas-vindas-conteudo > p {
+    font-size: 13px;
+  }
+
+  .boas-vindas-ilustracao {
+    height: 185px;
+    margin-top: 25px;
+  }
+
+  .ilustracao-centro {
+    width: 115px;
+    height: 115px;
+  }
+
+  .ilustracao-centro span {
+    font-size: 21px;
+  }
+
+  .ilustracao-cartao {
+    width: 88px;
+    height: 73px;
+  }
+
+  .ilustracao-cartao span {
+    font-size: 22px;
+  }
+
+  .ilustracao-cartao strong {
+    font-size: 10px;
+  }
+
+  .boas-vindas-frase {
+    font-size: 10px;
+  }
+
+  .decoracao-estrela {
+    top: 9%;
+    right: 10%;
+  }
+
+  .decoracao-coracao {
+    right: 7%;
+    bottom: 12%;
+  }
+
+  .cadastro-formulario-usuario {
+    padding: 32px 23px;
+    border-radius: 22px;
+    box-shadow: 6px 6px 0 #392052;
+  }
+
+  .cadastro-usuario-conteudo h2 {
+    font-size: 28px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .decoracao-estrela {
+    animation: none;
+  }
+
+  .campo-cadastro input,
+  .cadastro-usuario-conteudo form button {
+    transition: none;
+  }
+}

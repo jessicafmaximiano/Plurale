@@ -1,0 +1,733 @@
+/* =====================================================
+   PLURALÊ — VITRINE DO NEGÓCIO
+   IDENTIDADE VISUAL: NEON PLAYGROUND
+===================================================== */
+
+.pagina-vitrine {
+  --cor-roxo: #392052;
+  --cor-roxo-claro: #A855F7;
+  --cor-rosa: #FF4F87;
+  --cor-amarelo: #E8FF63;
+  --cor-turquesa: #48DCC0;
+  --cor-creme: #FFF8F3;
+  --cor-texto: #493B50;
+  --cor-suave: #796E7F;
+
+  width: 100%;
+  min-height: 100vh;
+  overflow: hidden;
+
+  background: var(--cor-creme);
+  color: var(--cor-texto);
+
+  font-family: 'Inter', sans-serif;
+}
+
+.pagina-vitrine *,
+.pagina-vitrine *::before,
+.pagina-vitrine *::after {
+  box-sizing: border-box;
+}
+
+.pagina-vitrine .container {
+  width: min(1180px, calc(100% - 48px));
+  margin: 0 auto;
+}
+
+
+/* =====================================================
+   1. CABEÇALHO DA VITRINE
+===================================================== */
+
+.pagina-vitrine .vitrine-cabecalho {
+  position: relative;
+  isolation: isolate;
+
+  padding: 75px 24px 85px;
+
+  overflow: hidden;
+
+  background: linear-gradient(
+    135deg,
+    #392052 0%,
+    #51266E 55%,
+    #713B91 100%
+  );
+
+  border-bottom: 5px solid var(--cor-amarelo);
+
+  color: #FFFFFF;
+  text-align: center;
+}
+
+.pagina-vitrine .vitrine-cabecalho::before,
+.pagina-vitrine .vitrine-cabecalho::after {
+  content: '';
+
+  position: absolute;
+  z-index: -1;
+
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.pagina-vitrine .vitrine-cabecalho::before {
+  width: 280px;
+  height: 280px;
+
+  top: -140px;
+  left: -80px;
+
+  border: 3px solid rgba(232, 255, 99, 0.35);
+}
+
+.pagina-vitrine .vitrine-cabecalho::after {
+  width: 330px;
+  height: 330px;
+
+  right: -110px;
+  bottom: -190px;
+
+  background: rgba(255, 79, 135, 0.18);
+}
+
+.pagina-vitrine .vitrine-cabecalho .container {
+  position: relative;
+  z-index: 1;
+}
+
+.pagina-vitrine .vitrine-categoria {
+  display: inline-block;
+
+  margin-bottom: 20px;
+  padding: 9px 17px;
+
+  border: 2px solid var(--cor-amarelo);
+  border-radius: 30px;
+
+  background: rgba(232, 255, 99, 0.1);
+
+  color: var(--cor-amarelo);
+
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.pagina-vitrine .vitrine-cabecalho h1 {
+  max-width: 900px;
+  margin: 0 auto;
+
+  color: #FFFFFF;
+
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(2.4rem, 5vw, 4.2rem);
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -2px;
+
+  overflow-wrap: anywhere;
+}
+
+.pagina-vitrine .vitrine-descricao-cabecalho {
+  max-width: 700px;
+  margin: 20px auto 0;
+
+  color: rgba(255, 255, 255, 0.9);
+
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+
+/* =====================================================
+   2. INFORMAÇÕES E CONTATOS
+===================================================== */
+
+.pagina-vitrine .vitrine-informacoes {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+
+  margin-top: 35px;
+  padding: 24px;
+
+  background: #FFFFFF;
+
+  border: 2px solid var(--cor-roxo);
+  border-radius: 16px;
+
+  box-shadow: 5px 5px 0 var(--cor-roxo);
+}
+
+.pagina-vitrine .vitrine-localizacao {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+
+  margin: 0;
+
+  color: var(--cor-texto);
+
+  font-size: 0.9rem;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.pagina-vitrine .vitrine-localizacao span {
+  flex-shrink: 0;
+}
+
+.pagina-vitrine .vitrine-contatos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.pagina-vitrine .vitrine-contatos a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 40px;
+  padding: 9px 16px;
+
+  border: 2px solid var(--cor-roxo);
+  border-radius: 10px;
+
+  background: var(--cor-amarelo);
+  color: var(--cor-roxo);
+
+  font-size: 0.8rem;
+  font-weight: 900;
+  text-decoration: none;
+
+  box-shadow: 3px 3px 0 var(--cor-roxo);
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    background 0.2s ease;
+}
+
+.pagina-vitrine .vitrine-contatos a:hover {
+  transform: translate(-2px, -2px);
+
+  background: var(--cor-turquesa);
+
+  box-shadow: 5px 5px 0 var(--cor-roxo);
+}
+
+.pagina-vitrine .vitrine-contatos a:active {
+  transform: translate(0, 0);
+  box-shadow: none;
+}
+
+
+/* =====================================================
+   3. CONTEÚDO PRINCIPAL
+===================================================== */
+
+.pagina-vitrine .vitrine-conteudo {
+  padding-top: 65px;
+  padding-bottom: 85px;
+}
+
+.pagina-vitrine .vitrine-titulo-secao {
+  position: relative;
+
+  display: inline-block;
+
+  margin: 0;
+  padding-bottom: 13px;
+
+  color: var(--cor-roxo);
+
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(1.8rem, 3vw, 2.4rem);
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.pagina-vitrine .vitrine-titulo-secao::after {
+  content: '';
+
+  position: absolute;
+  left: 0;
+  bottom: 0;
+
+  width: 65%;
+  height: 5px;
+
+  border-radius: 5px;
+
+  background: var(--cor-rosa);
+
+  transform: rotate(-1.5deg);
+}
+
+.pagina-vitrine .vitrine-subtitulo {
+  margin: 15px 0 30px;
+
+  color: var(--cor-suave);
+
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+
+/* =====================================================
+   4. GRADE DE PRODUTOS E SERVIÇOS
+===================================================== */
+
+.pagina-vitrine .vitrine-grade-produtos {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+}
+
+
+/* =====================================================
+   5. CARTÕES DE PRODUTOS E SERVIÇOS
+===================================================== */
+
+.pagina-vitrine .vitrine-card-produto {
+  min-width: 0;
+  overflow: hidden;
+
+  display: flex;
+  flex-direction: column;
+
+  background: #FFFFFF;
+
+  border: 2px solid var(--cor-roxo);
+  border-radius: 18px;
+
+  box-shadow: 5px 5px 0 var(--cor-roxo);
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.pagina-vitrine .vitrine-card-produto:hover {
+  transform: translate(-3px, -3px);
+
+  box-shadow: 8px 8px 0 var(--cor-roxo);
+}
+
+
+/* =====================================================
+   6. IMAGENS DOS PRODUTOS E SERVIÇOS
+===================================================== */
+
+.pagina-vitrine .vitrine-imagem-produto {
+  display: block;
+
+  width: 100%;
+  height: 220px;
+
+  object-fit: cover;
+
+  background: #F3E9FF;
+}
+
+.pagina-vitrine .vitrine-sem-imagem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  width: 100%;
+  height: 220px;
+
+  background:
+    radial-gradient(
+      circle at 20% 20%,
+      rgba(255, 79, 135, 0.2),
+      transparent 35%
+    ),
+    radial-gradient(
+      circle at 80% 80%,
+      rgba(72, 220, 192, 0.28),
+      transparent 35%
+    ),
+    #F3E9FF;
+
+  color: var(--cor-roxo);
+}
+
+.pagina-vitrine .vitrine-sem-imagem span {
+  font-size: 3rem;
+}
+
+.pagina-vitrine .vitrine-sem-imagem p {
+  margin: 0;
+
+  color: var(--cor-roxo);
+
+  font-size: 0.85rem;
+  font-weight: 800;
+}
+
+
+/* =====================================================
+   7. INFORMAÇÕES DOS PRODUTOS E SERVIÇOS
+===================================================== */
+
+.pagina-vitrine .vitrine-dados-produto {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+
+  padding: 21px;
+}
+
+.pagina-vitrine .vitrine-tipo-produto {
+  align-self: flex-start;
+
+  display: inline-flex;
+  align-items: center;
+
+  margin-bottom: 14px;
+  padding: 7px 13px;
+
+  border: 2px solid var(--cor-roxo);
+  border-radius: 8px;
+
+  background: var(--cor-amarelo);
+  color: var(--cor-roxo);
+
+  font-size: 0.75rem;
+  font-weight: 900;
+  letter-spacing: 0.3px;
+  text-transform: uppercase;
+
+  box-shadow: 3px 3px 0 var(--cor-roxo);
+}
+
+.pagina-vitrine .vitrine-dados-produto h3 {
+  margin: 0 0 10px;
+
+  color: var(--cor-roxo);
+
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 1.3rem;
+  font-weight: 800;
+  line-height: 1.3;
+
+  overflow-wrap: anywhere;
+}
+
+.pagina-vitrine .vitrine-descricao-produto {
+  margin: 0 0 17px;
+
+  color: var(--cor-suave);
+
+  font-size: 0.88rem;
+  line-height: 1.65;
+}
+
+.pagina-vitrine .vitrine-preco-produto {
+  margin: auto 0 0;
+  padding-top: 15px;
+
+  color: var(--cor-roxo);
+
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 1.45rem;
+  font-weight: 800;
+}
+
+
+/* =====================================================
+   8. BOTÃO DE INTERESSE — WHATSAPP
+===================================================== */
+
+.pagina-vitrine .vitrine-botao-interesse {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+
+  width: 100%;
+  min-height: 46px;
+  margin-top: 18px;
+  padding: 12px 16px;
+
+  border: 2px solid var(--cor-roxo);
+  border-radius: 10px;
+
+  background: var(--cor-roxo);
+  color: #FFFFFF;
+
+  font-family: 'Inter', sans-serif;
+  font-size: 0.88rem;
+  font-weight: 900;
+  text-align: center;
+  text-decoration: none;
+
+  box-shadow: 4px 4px 0 var(--cor-turquesa);
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    background 0.2s ease;
+}
+
+.pagina-vitrine .vitrine-botao-interesse:hover {
+  transform: translate(-2px, -2px);
+
+  background: var(--cor-roxo-claro);
+
+  box-shadow: 6px 6px 0 var(--cor-turquesa);
+}
+
+.pagina-vitrine .vitrine-botao-interesse:active {
+  transform: translate(0, 0);
+  box-shadow: none;
+}
+
+
+/* =====================================================
+   9. VITRINE SEM PRODUTOS OU SERVIÇOS
+===================================================== */
+
+.pagina-vitrine .vitrine-vazia {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 260px;
+  margin-top: 25px;
+  padding: 40px 25px;
+
+  border: 2px dashed var(--cor-roxo-claro);
+  border-radius: 18px;
+
+  background: #FFFFFF;
+
+  text-align: center;
+}
+
+.pagina-vitrine .vitrine-vazia h3 {
+  margin: 0 0 10px;
+
+  color: var(--cor-roxo);
+
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 1.4rem;
+  font-weight: 800;
+}
+
+.pagina-vitrine .vitrine-vazia p {
+  max-width: 480px;
+  margin: 0;
+
+  color: var(--cor-suave);
+
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+
+/* =====================================================
+   10. BOTÃO VOLTAR
+===================================================== */
+
+.pagina-vitrine .vitrine-voltar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 46px;
+  margin-top: 35px;
+  padding: 12px 20px;
+
+  border: 2px solid var(--cor-roxo);
+  border-radius: 10px;
+
+  background: var(--cor-amarelo);
+  color: var(--cor-roxo);
+
+  font-size: 0.88rem;
+  font-weight: 900;
+  text-decoration: none;
+
+  box-shadow: 4px 4px 0 var(--cor-roxo);
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    background 0.2s ease;
+}
+
+.pagina-vitrine .vitrine-voltar:hover {
+  transform: translate(-2px, -2px);
+
+  background: var(--cor-turquesa);
+
+  box-shadow: 6px 6px 0 var(--cor-roxo);
+}
+
+.pagina-vitrine .vitrine-voltar:active {
+  transform: translate(0, 0);
+  box-shadow: none;
+}
+
+
+/* =====================================================
+   11. CARREGAMENTO E ERROS
+===================================================== */
+
+.pagina-vitrine .vitrine-mensagem {
+  margin: 60px 0;
+  padding: 25px;
+
+  color: var(--cor-roxo);
+
+  font-size: 1rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+.pagina-vitrine .vitrine-erro {
+  margin: 60px 0 25px;
+  padding: 25px;
+
+  border: 2px solid #E74765;
+  border-radius: 12px;
+
+  background: #FFF0F2;
+  color: #A51E3C;
+
+  text-align: center;
+}
+
+.pagina-vitrine .vitrine-erro h2 {
+  margin: 0 0 10px;
+
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 1.4rem;
+  font-weight: 800;
+}
+
+.pagina-vitrine .vitrine-erro p {
+  margin: 0;
+
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+
+/* =====================================================
+   12. ACESSIBILIDADE
+===================================================== */
+
+.pagina-vitrine a:focus-visible {
+  outline: 3px solid var(--cor-rosa);
+  outline-offset: 4px;
+}
+
+
+/* =====================================================
+   13. TABLETS
+===================================================== */
+
+@media (max-width: 950px) {
+  .pagina-vitrine .vitrine-grade-produtos {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .pagina-vitrine .vitrine-informacoes {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+
+/* =====================================================
+   14. CELULARES
+===================================================== */
+
+@media (max-width: 600px) {
+  .pagina-vitrine .container {
+    width: calc(100% - 30px);
+  }
+
+  .pagina-vitrine .vitrine-cabecalho {
+    padding: 60px 20px 70px;
+  }
+
+  .pagina-vitrine .vitrine-cabecalho h1 {
+    font-size: 2.3rem;
+    letter-spacing: -1.3px;
+  }
+
+  .pagina-vitrine .vitrine-descricao-cabecalho {
+    font-size: 0.92rem;
+  }
+
+  .pagina-vitrine .vitrine-informacoes {
+    margin-top: 25px;
+    padding: 19px;
+
+    box-shadow: 4px 4px 0 var(--cor-roxo);
+  }
+
+  .pagina-vitrine .vitrine-contatos {
+    width: 100%;
+  }
+
+  .pagina-vitrine .vitrine-contatos a {
+    flex: 1;
+  }
+
+  .pagina-vitrine .vitrine-conteudo {
+    padding-top: 48px;
+    padding-bottom: 60px;
+  }
+
+  .pagina-vitrine .vitrine-titulo-secao {
+    font-size: 1.75rem;
+  }
+
+  .pagina-vitrine .vitrine-grade-produtos {
+    grid-template-columns: 1fr;
+    gap: 23px;
+  }
+
+  .pagina-vitrine .vitrine-imagem-produto,
+  .pagina-vitrine .vitrine-sem-imagem {
+    height: 220px;
+  }
+
+  .pagina-vitrine .vitrine-dados-produto {
+    padding: 19px;
+  }
+
+  .pagina-vitrine .vitrine-voltar {
+    width: 100%;
+  }
+}
+
+
+/* =====================================================
+   15. MOVIMENTO REDUZIDO
+===================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .pagina-vitrine *,
+  .pagina-vitrine *::before,
+  .pagina-vitrine *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}

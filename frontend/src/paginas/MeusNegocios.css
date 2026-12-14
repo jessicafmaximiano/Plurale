@@ -1,0 +1,1142 @@
+/* =====================================================
+   PLURALÊ
+   MEUS NEGÓCIOS
+   Identidade visual: Colorful & Playful
+===================================================== */
+
+/* -----------------------------------------------------
+   1. VARIÁVEIS E CONFIGURAÇÕES GERAIS
+----------------------------------------------------- */
+
+.pagina-meus-negocios {
+  --roxo: #392052;
+  --violeta: #9061F9;
+  --rosa: #FF6F91;
+  --amarelo: #FFD66B;
+  --menta: #65D9BD;
+  --creme: #FFF8F3;
+  --lilas: #F3E9FF;
+  --branco: #FFFFFF;
+  --texto: #392052;
+  --texto-suave: #756A80;
+
+  --borda: 2px solid var(--roxo);
+  --sombra: 5px 5px 0 var(--roxo);
+
+  width: 100%;
+  min-height: 100vh;
+  padding-bottom: 80px;
+
+  background: var(--creme);
+  color: var(--texto);
+
+  font-family: 'Inter', sans-serif;
+}
+
+.pagina-meus-negocios * {
+  box-sizing: border-box;
+}
+
+.pagina-meus-negocios h1,
+.pagina-meus-negocios h2,
+.pagina-meus-negocios h3 {
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+.pagina-meus-negocios button,
+.pagina-meus-negocios input,
+.pagina-meus-negocios select,
+.pagina-meus-negocios textarea {
+  font: inherit;
+}
+
+/* -----------------------------------------------------
+   2. CABEÇALHO
+----------------------------------------------------- */
+
+.cabecalho-meus-negocios {
+  position: relative;
+  overflow: hidden;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 245px;
+  padding: 55px 24px;
+
+  background:
+    radial-gradient(circle at 10% 20%, rgba(255, 214, 107, 0.45), transparent 20%),
+    radial-gradient(circle at 90% 80%, rgba(101, 217, 189, 0.35), transparent 22%),
+    linear-gradient(135deg, #392052 0%, #57347E 55%, #9061F9 100%);
+
+  color: var(--branco);
+  text-align: center;
+}
+
+.cabecalho-meus-negocios::before,
+.cabecalho-meus-negocios::after {
+  content: '';
+  position: absolute;
+  border: 2px solid rgba(255, 255, 255, 0.25);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.cabecalho-meus-negocios::before {
+  width: 180px;
+  height: 180px;
+  top: -100px;
+  left: 8%;
+}
+
+.cabecalho-meus-negocios::after {
+  width: 130px;
+  height: 130px;
+  right: 10%;
+  bottom: -75px;
+}
+
+.cabecalho-meus-negocios > span {
+  position: relative;
+  z-index: 1;
+
+  display: inline-block;
+  margin-bottom: 15px;
+  padding: 8px 17px;
+
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  border-radius: 30px;
+
+  background: rgba(255, 255, 255, 0.12);
+
+  color: var(--amarelo);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.cabecalho-meus-negocios h1 {
+  position: relative;
+  z-index: 1;
+
+  margin: 0;
+
+  color: var(--branco);
+  font-size: clamp(2rem, 5vw, 3.4rem);
+  font-weight: 800;
+  letter-spacing: -2px;
+  line-height: 1.1;
+}
+
+.cabecalho-meus-negocios p {
+  position: relative;
+  z-index: 1;
+
+  max-width: 620px;
+  margin: 15px auto 0;
+
+  color: rgba(255, 255, 255, 0.88);
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+/* -----------------------------------------------------
+   3. CONTEÚDO PRINCIPAL
+----------------------------------------------------- */
+
+.conteudo-meus-negocios {
+  position: relative;
+  z-index: 2;
+
+  width: min(1120px, calc(100% - 40px));
+  margin: -28px auto 0;
+  padding: 38px;
+
+  background: var(--branco);
+
+  border: var(--borda);
+  border-radius: 28px;
+
+  box-shadow: 7px 7px 0 var(--roxo);
+}
+
+.conteudo-meus-negocios > h2 {
+  margin: 0 0 25px;
+
+  font-size: 1.7rem;
+  font-weight: 800;
+  letter-spacing: -0.8px;
+}
+
+/* -----------------------------------------------------
+   4. MENSAGENS DE SUCESSO E ERRO
+----------------------------------------------------- */
+
+.mensagem-meus-negocios {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  margin-bottom: 25px;
+  padding: 15px 18px;
+
+  border: 2px solid var(--roxo);
+  border-radius: 15px;
+
+  font-size: 0.92rem;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.mensagem-meus-negocios.sucesso {
+  background: #DDF9EF;
+  color: var(--roxo);
+}
+
+.mensagem-meus-negocios.erro {
+  background: #FFE2E9;
+  color: var(--roxo);
+}
+
+/* -----------------------------------------------------
+   5. TÍTULO DA LISTAGEM
+----------------------------------------------------- */
+
+.titulo-listagem-negocios {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 15px;
+
+  margin-bottom: 27px;
+}
+
+.titulo-listagem-negocios h2 {
+  margin: 0;
+
+  font-size: 1.8rem;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+/* -----------------------------------------------------
+   6. GRADE DE NEGÓCIOS
+----------------------------------------------------- */
+
+.grade-meus-negocios {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+}
+
+/* -----------------------------------------------------
+   7. CARDS DOS NEGÓCIOS
+----------------------------------------------------- */
+
+.card-meus-negocios {
+  position: relative;
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+
+  min-width: 0;
+  padding: 26px;
+
+  background: var(--lilas);
+
+  border: var(--borda);
+  border-radius: 22px;
+
+  box-shadow: 4px 4px 0 var(--roxo);
+
+  transition:
+    transform 0.22s ease,
+    box-shadow 0.22s ease;
+}
+
+.card-meus-negocios:nth-child(3n + 2) {
+  background: #FFF0F4;
+}
+
+.card-meus-negocios:nth-child(3n) {
+  background: #E6FAF4;
+}
+
+.card-meus-negocios:hover {
+  transform: translate(-3px, -3px);
+  box-shadow: 7px 7px 0 var(--roxo);
+}
+
+.card-meus-negocios h3 {
+  margin: 17px 0 10px;
+
+  font-size: 1.45rem;
+  font-weight: 800;
+  letter-spacing: -0.7px;
+  line-height: 1.25;
+}
+
+.card-meus-negocios p {
+  margin: 0 0 15px;
+
+  color: var(--texto-suave);
+  font-size: 0.92rem;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+/* -----------------------------------------------------
+   8. ETIQUETA DE CATEGORIA
+----------------------------------------------------- */
+
+.categoria-meus-negocios {
+  display: inline-flex;
+  align-items: center;
+
+  width: fit-content;
+  padding: 7px 13px;
+
+  background: var(--amarelo);
+  color: var(--roxo);
+
+  border: 1.5px solid var(--roxo);
+  border-radius: 30px;
+
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.4px;
+}
+
+/* -----------------------------------------------------
+   9. DETALHES DO NEGÓCIO
+----------------------------------------------------- */
+
+.detalhes-meus-negocios {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+
+  width: 100%;
+  margin: 12px 0 20px;
+}
+
+.detalhes-meus-negocios span {
+  display: inline-flex;
+  align-items: center;
+
+  max-width: 100%;
+  padding: 8px 11px;
+
+  background: rgba(255, 255, 255, 0.8);
+
+  border: 1px solid rgba(57, 32, 82, 0.35);
+  border-radius: 10px;
+
+  color: var(--roxo);
+  font-size: 0.78rem;
+  font-weight: 600;
+
+  overflow-wrap: anywhere;
+}
+
+/* -----------------------------------------------------
+   10. AÇÕES DOS CARDS
+----------------------------------------------------- */
+
+.acoes-meus-negocios {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 11px;
+
+  width: 100%;
+  margin-top: auto;
+  padding-top: 15px;
+}
+
+.botao-editar-negocio,
+.botao-desativar-negocio,
+.botao-reativar-negocio,
+.botao-cancelar-edicao,
+.botoes-edicao-negocio button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  min-height: 45px;
+  padding: 11px 17px;
+
+  border: 2px solid var(--roxo);
+  border-radius: 12px;
+
+  color: var(--roxo);
+  font-size: 0.85rem;
+  font-weight: 800;
+
+  cursor: pointer;
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    filter 0.2s ease;
+}
+
+.botao-editar-negocio {
+  background: var(--amarelo);
+}
+
+.botao-desativar-negocio {
+  background: var(--rosa);
+}
+
+.botao-reativar-negocio {
+  background: var(--menta);
+}
+
+.botao-editar-negocio:hover,
+.botao-desativar-negocio:hover,
+.botao-reativar-negocio:hover,
+.botao-cancelar-edicao:hover,
+.botoes-edicao-negocio button:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 3px 3px 0 var(--roxo);
+  filter: brightness(1.03);
+}
+
+.botao-editar-negocio:active,
+.botao-desativar-negocio:active,
+.botao-reativar-negocio:active,
+.botao-novo-negocio:active {
+  transform: translate(1px, 1px);
+  box-shadow: none;
+}
+
+/* -----------------------------------------------------
+   11. BOTÃO NOVO NEGÓCIO
+----------------------------------------------------- */
+
+.botao-novo-negocio {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  min-height: 52px;
+  margin: 30px 0 15px;
+  padding: 14px 23px;
+
+  background: var(--roxo);
+  color: var(--amarelo);
+
+  border: 2px solid var(--roxo);
+  border-radius: 14px;
+
+  box-shadow: 4px 4px 0 var(--violeta);
+
+  font-size: 0.95rem;
+  font-weight: 800;
+  text-decoration: none;
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.botao-novo-negocio:hover {
+  transform: translate(-3px, -3px);
+  box-shadow: 7px 7px 0 var(--violeta);
+}
+
+/* -----------------------------------------------------
+   12. ESTADO VAZIO
+----------------------------------------------------- */
+
+.vazio-meus-negocios {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  padding: 48px 25px;
+
+  background:
+    radial-gradient(circle at 10% 10%, rgba(255, 214, 107, 0.35), transparent 25%),
+    var(--lilas);
+
+  border: 2px dashed var(--violeta);
+  border-radius: 22px;
+
+  text-align: center;
+}
+
+.vazio-meus-negocios h2,
+.vazio-meus-negocios h3 {
+  margin: 0 0 12px;
+
+  font-size: 1.5rem;
+  font-weight: 800;
+}
+
+.vazio-meus-negocios p {
+  max-width: 480px;
+  margin: 0;
+
+  color: var(--texto-suave);
+  line-height: 1.7;
+}
+
+/* -----------------------------------------------------
+   13. NEGÓCIOS DESATIVADOS
+----------------------------------------------------- */
+
+.secao-negocios-desativados {
+  margin-top: 45px;
+  padding: 28px;
+
+  background: #FFF5DF;
+
+  border: var(--borda);
+  border-radius: 22px;
+}
+
+.secao-negocios-desativados h2 {
+  margin: 0 0 20px;
+
+  font-size: 1.6rem;
+  font-weight: 800;
+}
+
+.card-negocio-desativado {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+
+  margin-top: 17px;
+  padding: 22px;
+
+  background: var(--branco);
+
+  border: 2px solid var(--roxo);
+  border-radius: 17px;
+
+  box-shadow: 3px 3px 0 var(--roxo);
+}
+
+.card-negocio-desativado h3 {
+  margin: 14px 0 8px;
+
+  font-size: 1.2rem;
+  font-weight: 800;
+}
+
+.card-negocio-desativado p {
+  color: var(--texto-suave);
+  line-height: 1.6;
+}
+
+.etiqueta-negocio-desativado {
+  display: inline-flex;
+  align-items: center;
+
+  padding: 6px 12px;
+
+  background: var(--rosa);
+  color: var(--roxo);
+
+  border: 1.5px solid var(--roxo);
+  border-radius: 30px;
+
+  font-size: 0.75rem;
+  font-weight: 800;
+}
+
+/* -----------------------------------------------------
+   14. FORMULÁRIO DE EDIÇÃO
+----------------------------------------------------- */
+
+.area-edicao-negocio {
+  width: 100%;
+  margin-top: 20px;
+  padding: 28px;
+
+  background: var(--lilas);
+
+  border: 2px solid var(--roxo);
+  border-radius: 22px;
+
+  box-shadow: 4px 4px 0 var(--roxo);
+}
+
+.titulo-edicao-negocio {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  margin-bottom: 25px;
+}
+
+.titulo-edicao-negocio h2 {
+  margin: 0;
+
+  font-size: 1.5rem;
+  font-weight: 800;
+}
+
+.titulo-edicao-negocio > span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 38px;
+  height: 38px;
+
+  background: var(--amarelo);
+  border: 2px solid var(--roxo);
+  border-radius: 12px;
+
+  color: var(--roxo);
+  font-weight: 900;
+}
+
+.campo-meus-negocios {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+  margin-bottom: 19px;
+}
+
+.campo-meus-negocios label {
+  color: var(--roxo);
+  font-size: 0.88rem;
+  font-weight: 800;
+}
+
+.campo-meus-negocios input,
+.campo-meus-negocios select,
+.campo-meus-negocios textarea {
+  width: 100%;
+  min-height: 48px;
+  padding: 12px 15px;
+
+  background: var(--branco);
+  color: var(--roxo);
+
+  border: 2px solid rgba(57, 32, 82, 0.45);
+  border-radius: 12px;
+
+  outline: none;
+
+  font-size: 0.9rem;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.campo-meus-negocios textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+.campo-meus-negocios input:focus,
+.campo-meus-negocios select:focus,
+.campo-meus-negocios textarea:focus {
+  border-color: var(--violeta);
+  box-shadow: 0 0 0 4px rgba(144, 97, 249, 0.15);
+}
+
+.campo-meus-negocios input::placeholder,
+.campo-meus-negocios textarea::placeholder {
+  color: #A69AAD;
+}
+
+/* -----------------------------------------------------
+   15. BOTÕES DO FORMULÁRIO
+----------------------------------------------------- */
+
+.botoes-edicao-negocio {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+
+  margin-top: 25px;
+}
+
+.botoes-edicao-negocio button[type="submit"] {
+  background: var(--menta);
+  color: var(--roxo);
+}
+
+.botao-cancelar-edicao {
+  background: var(--rosa);
+}
+
+/* -----------------------------------------------------
+   16. MODAL DE EDIÇÃO
+----------------------------------------------------- */
+
+.modal-edicao-negocio {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 24px;
+
+  background: rgba(30, 16, 45, 0.72);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+
+  overflow-y: auto;
+
+  animation: aparecerModalNegocio 0.25s ease;
+}
+
+.modal-edicao-negocio .area-edicao-negocio {
+  position: relative;
+
+  width: min(100%, 760px);
+  max-height: 90vh;
+
+  margin: auto;
+  padding: 35px;
+
+  background:
+    radial-gradient(
+      circle at 100% 0%,
+      rgba(255, 111, 145, 0.18),
+      transparent 28%
+    ),
+    var(--lilas);
+
+  border: 2px solid var(--roxo);
+  border-radius: 23px;
+
+  box-shadow: 7px 7px 0 var(--roxo);
+
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+@keyframes aparecerModalNegocio {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+/* Botão fechar */
+
+.botao-fechar-modal-edicao {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  z-index: 2;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 42px;
+  height: 42px;
+  padding: 0;
+
+  background: var(--amarelo);
+  color: var(--roxo);
+
+  border: 2px solid var(--roxo);
+  border-radius: 12px;
+
+  font-size: 1.8rem;
+  font-weight: 800;
+  line-height: 1;
+
+  cursor: pointer;
+
+  transition:
+    transform 0.2s ease,
+    background 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.botao-fechar-modal-edicao:hover {
+  background: var(--rosa);
+  transform: rotate(5deg);
+  box-shadow: 3px 3px 0 var(--roxo);
+}
+
+.botao-fechar-modal-edicao:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Título do modal */
+
+.modal-edicao-negocio .titulo-edicao-negocio {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+
+  margin-bottom: 25px;
+  padding-right: 45px;
+}
+
+.modal-edicao-negocio .titulo-edicao-negocio > span {
+  display: inline-flex;
+
+  width: fit-content;
+  height: auto;
+
+  padding: 7px 13px;
+
+  background: var(--amarelo);
+
+  border: 1.5px solid var(--roxo);
+  border-radius: 30px;
+
+  font-size: 0.72rem;
+  letter-spacing: 0.5px;
+}
+
+.modal-edicao-negocio .titulo-edicao-negocio h2 {
+  margin: 5px 0 0;
+
+  font-size: 1.7rem;
+  line-height: 1.2;
+}
+
+.modal-edicao-negocio .titulo-edicao-negocio p {
+  margin: 0;
+
+  color: var(--texto-suave);
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+/* -----------------------------------------------------
+   17. IMAGEM DO NEGÓCIO NO MODAL
+----------------------------------------------------- */
+
+.campo-imagem-edicao {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+
+  margin-bottom: 25px;
+  padding: 20px;
+
+  background: rgba(255, 255, 255, 0.65);
+
+  border: 2px dashed var(--violeta);
+  border-radius: 17px;
+}
+
+.campo-imagem-edicao > label:first-child {
+  color: var(--roxo);
+  font-size: 0.9rem;
+  font-weight: 800;
+}
+
+.preview-imagem-negocio {
+  display: block;
+
+  width: 100%;
+  max-width: 280px;
+  height: 180px;
+
+  object-fit: cover;
+  object-position: center;
+
+  background: var(--branco);
+
+  border: 2px solid var(--roxo);
+  border-radius: 14px;
+
+  box-shadow: 3px 3px 0 var(--roxo);
+}
+
+.sem-imagem-negocio {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+  max-width: 280px;
+  min-height: 150px;
+  padding: 20px;
+
+  background: var(--branco);
+
+  border: 2px dashed var(--violeta);
+  border-radius: 14px;
+
+  text-align: center;
+}
+
+.sem-imagem-negocio span {
+  font-size: 2.5rem;
+}
+
+.sem-imagem-negocio p {
+  margin: 8px 0 0;
+
+  color: var(--texto-suave);
+  font-size: 0.82rem;
+  line-height: 1.5;
+}
+
+/* Botão para escolher imagem */
+
+.botao-selecionar-imagem {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 43px;
+  padding: 10px 16px;
+
+  background: var(--amarelo);
+  color: var(--roxo);
+
+  border: 2px solid var(--roxo);
+  border-radius: 12px;
+
+  font-size: 0.82rem;
+  font-weight: 800;
+
+  cursor: pointer;
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    filter 0.2s ease;
+}
+
+.botao-selecionar-imagem:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 3px 3px 0 var(--roxo);
+  filter: brightness(1.03);
+}
+
+/* Campo de arquivo visualmente oculto,
+   mas ainda acessível pelo botão associado */
+
+.campo-imagem-edicao input[type="file"] {
+  position: absolute;
+
+  width: 1px;
+  height: 1px;
+
+  padding: 0;
+  margin: -1px;
+
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+
+  border: 0;
+}
+
+.campo-imagem-edicao small {
+  color: var(--texto-suave);
+  font-size: 0.76rem;
+  line-height: 1.5;
+}
+
+/* -----------------------------------------------------
+   18. ESTADOS DE INTERAÇÃO
+----------------------------------------------------- */
+
+.pagina-meus-negocios button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+.pagina-meus-negocios button:focus-visible,
+.pagina-meus-negocios a:focus-visible,
+.pagina-meus-negocios input:focus-visible,
+.pagina-meus-negocios select:focus-visible,
+.pagina-meus-negocios textarea:focus-visible {
+  outline: 3px solid var(--violeta);
+  outline-offset: 3px;
+}
+
+/* -----------------------------------------------------
+   19. RESPONSIVIDADE — TABLETS
+----------------------------------------------------- */
+
+@media (max-width: 900px) {
+  .conteudo-meus-negocios {
+    width: min(100% - 32px, 760px);
+    padding: 28px;
+  }
+
+  .grade-meus-negocios {
+    grid-template-columns: 1fr;
+  }
+
+  .cabecalho-meus-negocios {
+    min-height: 220px;
+  }
+}
+
+/* -----------------------------------------------------
+   20. RESPONSIVIDADE — CELULARES
+----------------------------------------------------- */
+
+@media (max-width: 600px) {
+  .pagina-meus-negocios {
+    padding-bottom: 45px;
+  }
+
+  .cabecalho-meus-negocios {
+    min-height: 205px;
+    padding: 40px 20px;
+  }
+
+  .cabecalho-meus-negocios h1 {
+    font-size: 2.1rem;
+    letter-spacing: -1px;
+  }
+
+  .cabecalho-meus-negocios p {
+    font-size: 0.88rem;
+  }
+
+  .conteudo-meus-negocios {
+    width: calc(100% - 24px);
+    margin-top: -18px;
+    padding: 21px;
+
+    border-radius: 21px;
+    box-shadow: 5px 5px 0 var(--roxo);
+  }
+
+  .titulo-listagem-negocios {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .titulo-listagem-negocios h2 {
+    font-size: 1.5rem;
+  }
+
+  .card-meus-negocios {
+    padding: 20px;
+  }
+
+  .card-meus-negocios h3 {
+    font-size: 1.25rem;
+  }
+
+  .acoes-meus-negocios {
+    flex-direction: column;
+  }
+
+  .acoes-meus-negocios button {
+    width: 100%;
+  }
+
+  .botao-novo-negocio {
+    width: 100%;
+  }
+
+  .secao-negocios-desativados {
+    padding: 20px;
+  }
+
+  .area-edicao-negocio {
+    padding: 20px;
+  }
+
+  .botoes-edicao-negocio {
+    flex-direction: column;
+  }
+
+  .botoes-edicao-negocio button {
+    width: 100%;
+  }
+
+  .detalhes-meus-negocios {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  /* Modal em telas pequenas */
+
+  .modal-edicao-negocio {
+    align-items: flex-start;
+    padding: 12px;
+  }
+
+  .modal-edicao-negocio .area-edicao-negocio {
+    width: 100%;
+    max-height: calc(100vh - 24px);
+
+    margin: auto;
+    padding: 24px 19px;
+
+    border-radius: 19px;
+    box-shadow: 5px 5px 0 var(--roxo);
+  }
+
+  .modal-edicao-negocio .titulo-edicao-negocio {
+    padding-right: 38px;
+  }
+
+  .modal-edicao-negocio .titulo-edicao-negocio h2 {
+    font-size: 1.4rem;
+  }
+
+  .botao-fechar-modal-edicao {
+    top: 10px;
+    right: 10px;
+
+    width: 37px;
+    height: 37px;
+  }
+
+  .preview-imagem-negocio,
+  .sem-imagem-negocio {
+    max-width: 100%;
+  }
+
+  .botoes-edicao-negocio {
+    flex-direction: column;
+  }
+
+  .botoes-edicao-negocio button {
+    width: 100%;
+  }
+}
+
+/* -----------------------------------------------------
+   21. ACESSIBILIDADE — MOVIMENTO REDUZIDO
+----------------------------------------------------- */
+
+@media (prefers-reduced-motion: reduce) {
+  .pagina-meus-negocios *,
+  .pagina-meus-negocios *::before,
+  .pagina-meus-negocios *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

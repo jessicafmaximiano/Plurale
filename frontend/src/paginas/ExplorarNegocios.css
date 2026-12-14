@@ -1,0 +1,850 @@
+/* =====================================================
+   PLURALÊ — EXPLORAR NEGÓCIOS
+   IDENTIDADE VISUAL: NEON PLAYGROUND
+===================================================== */
+
+.pagina-explorar {
+  --cor-roxo: #392052;
+  --cor-roxo-claro: #A855F7;
+  --cor-rosa: #FF4F87;
+  --cor-amarelo: #E8FF63;
+  --cor-turquesa: #48DCC0;
+  --cor-creme: #FFF8F3;
+  --cor-texto: #493B50;
+  --cor-suave: #796E7F;
+
+  width: 100%;
+  min-height: 100vh;
+  overflow: hidden;
+
+  background: var(--cor-creme);
+  color: var(--cor-texto);
+
+  font-family: 'Inter', sans-serif;
+}
+
+.pagina-explorar *,
+.pagina-explorar *::before,
+.pagina-explorar *::after {
+  box-sizing: border-box;
+}
+
+
+/* =====================================================
+   1. CABEÇALHO / HERO
+===================================================== */
+
+.pagina-explorar .explorar-cabecalho {
+  position: relative;
+  isolation: isolate;
+
+  padding: 75px 24px 115px;
+
+  overflow: hidden;
+
+  background: linear-gradient(
+    135deg,
+    #392052 0%,
+    #51266E 55%,
+    #713B91 100%
+  );
+
+  border-bottom: 5px solid var(--cor-amarelo);
+
+  color: #FFFFFF;
+  text-align: center;
+}
+
+.pagina-explorar .explorar-cabecalho::before,
+.pagina-explorar .explorar-cabecalho::after {
+  content: '';
+
+  position: absolute;
+  z-index: -1;
+
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.pagina-explorar .explorar-cabecalho::before {
+  width: 280px;
+  height: 280px;
+
+  top: -140px;
+  left: -80px;
+
+  border: 3px solid rgba(232, 255, 99, 0.35);
+}
+
+.pagina-explorar .explorar-cabecalho::after {
+  width: 330px;
+  height: 330px;
+
+  right: -110px;
+  bottom: -190px;
+
+  background: rgba(255, 79, 135, 0.18);
+}
+
+.pagina-explorar .explorar-cabecalho .container {
+  position: relative;
+  z-index: 1;
+
+  width: min(1180px, 100%);
+  margin: 0 auto;
+}
+
+.pagina-explorar .explorar-cabecalho span {
+  display: inline-block;
+
+  margin-bottom: 20px;
+  padding: 9px 17px;
+
+  border: 2px solid var(--cor-amarelo);
+  border-radius: 30px;
+
+  background: rgba(232, 255, 99, 0.1);
+
+  color: var(--cor-amarelo);
+
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.pagina-explorar .explorar-cabecalho h1 {
+  max-width: 900px;
+  margin: 0 auto;
+
+  color: #FFFFFF;
+
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(2.4rem, 5vw, 4.2rem);
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -2px;
+}
+
+.pagina-explorar .explorar-cabecalho p {
+  max-width: 650px;
+  margin: 20px auto 0;
+
+  color: rgba(255, 255, 255, 0.9);
+
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+
+/* =====================================================
+   2. CONTEÚDO PRINCIPAL
+===================================================== */
+
+.pagina-explorar .explorar-conteudo {
+  position: relative;
+  z-index: 2;
+
+  width: 100%;
+  padding: 0 24px 85px;
+}
+
+.pagina-explorar .explorar-conteudo > .container {
+  width: min(1180px, 100%);
+  margin: -55px auto 0;
+}
+
+
+/* =====================================================
+   3. FORMULÁRIO DE BUSCA E FILTROS
+===================================================== */
+
+.pagina-explorar .explorar-filtros {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr auto;
+  align-items: end;
+  gap: 15px;
+
+  padding: 25px;
+
+  background: #FFFFFF;
+
+  border: 3px solid var(--cor-roxo);
+  border-radius: 20px;
+
+  box-shadow: 7px 7px 0 var(--cor-roxo);
+}
+
+.pagina-explorar .explorar-filtros input,
+.pagina-explorar .explorar-filtros select {
+  width: 100%;
+  min-width: 0;
+  height: 49px;
+
+  padding: 0 14px;
+
+  border: 2px solid #E5DCEB;
+  border-radius: 10px;
+
+  outline: none;
+
+  background: #FFFCFA;
+  color: var(--cor-texto);
+
+  font-family: 'Inter', sans-serif;
+  font-size: 0.9rem;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.pagina-explorar .explorar-filtros input::placeholder {
+  color: #A69BAA;
+}
+
+.pagina-explorar .explorar-filtros input:focus,
+.pagina-explorar .explorar-filtros select:focus {
+  border-color: var(--cor-roxo-claro);
+
+  box-shadow: 0 0 0 3px rgba(168, 85, 247, 0.15);
+}
+
+
+/* Botão Buscar */
+
+.pagina-explorar .explorar-filtros .botao-principal {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-width: 110px;
+  height: 49px;
+
+  padding: 0 22px;
+
+  border: 2px solid var(--cor-roxo);
+  border-radius: 10px;
+
+  background: var(--cor-amarelo);
+  color: var(--cor-roxo);
+
+  font-weight: 900;
+  white-space: nowrap;
+
+  cursor: pointer;
+
+  box-shadow: 3px 3px 0 var(--cor-roxo);
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    background 0.2s ease;
+}
+
+.pagina-explorar .explorar-filtros .botao-principal:hover {
+  transform: translate(-2px, -2px);
+
+  background: #F2FF9B;
+
+  box-shadow: 5px 5px 0 var(--cor-roxo);
+}
+
+.pagina-explorar .explorar-filtros .botao-principal:active {
+  transform: translate(0, 0);
+  box-shadow: none;
+}
+
+
+/* Botão Limpar filtros */
+
+.pagina-explorar .botao-limpar-filtros {
+  grid-column: 1 / -1;
+  justify-self: end;
+
+  padding: 5px 8px;
+
+  border: none;
+  background: transparent;
+
+  color: var(--cor-roxo-claro);
+
+  font-size: 0.85rem;
+  font-weight: 800;
+
+  cursor: pointer;
+}
+
+.pagina-explorar .botao-limpar-filtros:hover {
+  color: var(--cor-rosa);
+  text-decoration: underline;
+}
+
+
+/* =====================================================
+   4. LISTAGEM DE NEGÓCIOS
+===================================================== */
+
+.pagina-explorar .explorar-listagem {
+  margin-top: 65px;
+}
+
+.pagina-explorar .explorar-listagem h2 {
+  position: relative;
+
+  display: inline-block;
+
+  margin: 0;
+  padding-bottom: 13px;
+
+  color: var(--cor-roxo);
+
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(1.8rem, 3vw, 2.4rem);
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.pagina-explorar .explorar-listagem h2::after {
+  content: '';
+
+  position: absolute;
+  left: 0;
+  bottom: 0;
+
+  width: 65%;
+  height: 5px;
+
+  border-radius: 5px;
+
+  background: var(--cor-rosa);
+
+  transform: rotate(-1.5deg);
+}
+
+.pagina-explorar .quantidade-negocios {
+  margin: 13px 0 22px;
+
+  color: var(--cor-suave);
+
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+
+/* =====================================================
+   5. GRADE DE NEGÓCIOS
+===================================================== */
+
+.pagina-explorar .grade-negocios {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+}
+
+
+/* =====================================================
+   6. CARTÕES DOS NEGÓCIOS
+===================================================== */
+
+.pagina-explorar .card-negocio {
+  min-width: 0;
+  overflow: hidden;
+
+  display: flex;
+  flex-direction: column;
+
+  background: #FFFFFF;
+
+  border: 2px solid var(--cor-roxo);
+  border-radius: 18px;
+
+  box-shadow: 5px 5px 0 var(--cor-roxo);
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.pagina-explorar .card-negocio:hover {
+  transform: translate(-3px, -3px);
+
+  box-shadow: 8px 8px 0 var(--cor-roxo);
+}
+
+
+/* =====================================================
+   7. IMAGENS DOS NEGÓCIOS
+===================================================== */
+
+.pagina-explorar img.imagem-negocio {
+  display: block;
+
+  width: 100%;
+  height: 205px;
+
+  object-fit: cover;
+
+  background: #F3E9FF;
+}
+
+.pagina-explorar .imagem-negocio-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  width: 100%;
+  height: 205px;
+
+  background:
+    radial-gradient(
+      circle at 20% 20%,
+      rgba(255, 79, 135, 0.2),
+      transparent 35%
+    ),
+    radial-gradient(
+      circle at 80% 80%,
+      rgba(72, 220, 192, 0.28),
+      transparent 35%
+    ),
+    #F3E9FF;
+
+  color: var(--cor-roxo);
+}
+
+.pagina-explorar .imagem-negocio-placeholder span {
+  font-size: 3rem;
+}
+
+.pagina-explorar .imagem-negocio-placeholder p {
+  margin: 0;
+
+  color: var(--cor-roxo);
+
+  font-size: 0.85rem;
+  font-weight: 800;
+  letter-spacing: 0.3px;
+}
+
+
+/* =====================================================
+   8. CATEGORIAS — ETIQUETAS DOS NEGÓCIOS
+===================================================== */
+
+.pagina-explorar .categoria-negocio {
+  align-self: flex-start;
+
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+
+  max-width: 100%;
+  margin-bottom: 15px;
+  padding: 7px 13px;
+
+  overflow: hidden;
+
+  border: 2px solid var(--cor-roxo);
+  border-radius: 8px;
+
+  background: var(--cor-amarelo);
+  color: var(--cor-roxo);
+
+  font-size: 0.75rem;
+  font-weight: 900;
+  letter-spacing: 0.3px;
+  text-transform: uppercase;
+
+  text-overflow: ellipsis;
+  white-space: nowrap;
+
+  box-shadow: 3px 3px 0 var(--cor-roxo);
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.pagina-explorar .categoria-negocio::before {
+  content: '';
+
+  width: 7px;
+  height: 7px;
+
+  flex-shrink: 0;
+
+  border-radius: 50%;
+
+  background: var(--cor-rosa);
+}
+
+.pagina-explorar .card-negocio:hover .categoria-negocio {
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0 var(--cor-roxo);
+}
+
+
+/* =====================================================
+   9. CONTEÚDO INTERNO DOS CARTÕES
+===================================================== */
+
+.pagina-explorar .conteudo-card-negocio {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+
+  padding: 21px;
+}
+
+.pagina-explorar .conteudo-card-negocio h3 {
+  margin: 0 0 10px;
+
+  color: var(--cor-roxo);
+
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 1.3rem;
+  font-weight: 800;
+  line-height: 1.3;
+
+  overflow-wrap: anywhere;
+}
+
+.pagina-explorar .descricao-negocio {
+  display: -webkit-box;
+
+  margin: 0 0 17px;
+
+  overflow: hidden;
+
+  color: var(--cor-suave);
+
+  font-size: 0.88rem;
+  line-height: 1.65;
+
+  -webkit-box-orient: vertical;
+  line-clamp: 3;
+  -webkit-line-clamp: 3;
+}
+
+.pagina-explorar .localizacao-negocio {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+
+  margin-top: auto;
+  padding-top: 13px;
+
+  color: var(--cor-texto);
+
+  font-size: 0.82rem;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.pagina-explorar .localizacao-negocio span {
+  flex-shrink: 0;
+}
+
+
+/* =====================================================
+   BOTÃO — ACESSAR VITRINE DO NEGÓCIO
+===================================================== */
+
+.pagina-explorar .botao-vitrine-produtos {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+  min-height: 46px;
+  margin-top: 18px;
+  padding: 12px 18px;
+
+  border: 2px solid var(--cor-roxo);
+  border-radius: 10px;
+
+  background: var(--cor-roxo);
+  color: #FFFFFF;
+
+  font-family: 'Inter', sans-serif;
+  font-size: 0.9rem;
+  font-weight: 900;
+  text-decoration: none;
+
+  box-shadow: 4px 4px 0 var(--cor-rosa);
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    background 0.2s ease;
+}
+
+.pagina-explorar .botao-vitrine-produtos:hover {
+  transform: translate(-2px, -2px);
+
+  background: var(--cor-roxo-claro);
+
+  box-shadow: 6px 6px 0 var(--cor-rosa);
+}
+
+.pagina-explorar .botao-vitrine-produtos:active {
+  transform: translate(0, 0);
+  box-shadow: none;
+}
+
+/* =====================================================
+   10. CONTATOS — WHATSAPP, INSTAGRAM E SITE
+===================================================== */
+
+.pagina-explorar .contatos-negocio {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+
+  margin-top: 17px;
+  padding-top: 15px;
+
+  border-top: 1px solid #EEE6F0;
+}
+
+.pagina-explorar .contatos-negocio a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 40px;
+  padding: 9px 15px;
+
+  border: 2px solid var(--cor-roxo);
+  border-radius: 10px;
+
+  background: var(--cor-amarelo);
+  color: var(--cor-roxo);
+
+  font-size: 0.8rem;
+  font-weight: 900;
+  text-decoration: none;
+
+  box-shadow: 3px 3px 0 var(--cor-roxo);
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    background 0.2s ease;
+}
+
+.pagina-explorar .contatos-negocio a:hover {
+  transform: translate(-2px, -2px);
+
+  background: var(--cor-turquesa);
+  color: var(--cor-roxo);
+
+  box-shadow: 5px 5px 0 var(--cor-roxo);
+}
+
+.pagina-explorar .contatos-negocio a:active {
+  transform: translate(0, 0);
+  box-shadow: none;
+}
+
+
+/* =====================================================
+   11. ESTADO SEM RESULTADOS
+===================================================== */
+
+.pagina-explorar .nenhum-negocio {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 300px;
+  margin-top: 25px;
+  padding: 40px 25px;
+
+  border: 2px dashed var(--cor-roxo-claro);
+  border-radius: 18px;
+
+  background: #FFFFFF;
+
+  text-align: center;
+}
+
+.pagina-explorar .nenhum-negocio h3 {
+  margin: 0 0 10px;
+
+  color: var(--cor-roxo);
+
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 1.4rem;
+  font-weight: 800;
+}
+
+.pagina-explorar .nenhum-negocio p {
+  max-width: 450px;
+  margin: 0 0 20px;
+
+  color: var(--cor-suave);
+
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.pagina-explorar .nenhum-negocio .botao-principal {
+  padding: 12px 20px;
+
+  border: 2px solid var(--cor-roxo);
+  border-radius: 10px;
+
+  background: var(--cor-amarelo);
+  color: var(--cor-roxo);
+
+  font-weight: 900;
+
+  box-shadow: 3px 3px 0 var(--cor-roxo);
+
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.pagina-explorar .nenhum-negocio .botao-principal:hover {
+  transform: translate(-2px, -2px);
+}
+
+
+/* =====================================================
+   12. CARREGAMENTO E ERROS
+===================================================== */
+
+.pagina-explorar .explorar-listagem > p:not(.quantidade-negocios) {
+  color: var(--cor-suave);
+  line-height: 1.6;
+}
+
+.pagina-explorar .mensagem-erro-explorar {
+  margin: 25px 0;
+  padding: 17px 20px;
+
+  border: 2px solid #E74765;
+  border-radius: 12px;
+
+  background: #FFF0F2;
+  color: #A51E3C;
+
+  font-size: 0.9rem;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+
+/* =====================================================
+   13. ACESSIBILIDADE
+===================================================== */
+
+.pagina-explorar button:focus-visible,
+.pagina-explorar a:focus-visible,
+.pagina-explorar input:focus-visible,
+.pagina-explorar select:focus-visible {
+  outline: 3px solid var(--cor-rosa);
+  outline-offset: 4px;
+}
+
+
+/* =====================================================
+   14. TABLETS
+===================================================== */
+
+@media (max-width: 950px) {
+  .pagina-explorar .explorar-filtros {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .pagina-explorar .explorar-filtros .botao-principal {
+    width: 100%;
+  }
+
+  .pagina-explorar .grade-negocios {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+
+/* =====================================================
+   15. CELULARES
+===================================================== */
+
+@media (max-width: 600px) {
+  .pagina-explorar .explorar-cabecalho {
+    padding: 60px 20px 95px;
+  }
+
+  .pagina-explorar .explorar-cabecalho h1 {
+    font-size: 2.3rem;
+    letter-spacing: -1.3px;
+  }
+
+  .pagina-explorar .explorar-cabecalho p {
+    font-size: 0.92rem;
+  }
+
+  .pagina-explorar .explorar-conteudo {
+    padding-right: 15px;
+    padding-left: 15px;
+  }
+
+  .pagina-explorar .explorar-conteudo > .container {
+    margin-top: -45px;
+  }
+
+  .pagina-explorar .explorar-filtros {
+    grid-template-columns: 1fr;
+    gap: 15px;
+
+    padding: 19px;
+
+    box-shadow: 5px 5px 0 var(--cor-roxo);
+  }
+
+  .pagina-explorar .botao-limpar-filtros {
+    grid-column: auto;
+  }
+
+  .pagina-explorar .explorar-listagem {
+    margin-top: 48px;
+  }
+
+  .pagina-explorar .explorar-listagem h2 {
+    font-size: 1.75rem;
+  }
+
+  .pagina-explorar .grade-negocios {
+    grid-template-columns: 1fr;
+    gap: 23px;
+  }
+
+  .pagina-explorar img.imagem-negocio,
+  .pagina-explorar .imagem-negocio-placeholder {
+    height: 220px;
+  }
+
+  .pagina-explorar .conteudo-card-negocio {
+    padding: 19px;
+  }
+}
+
+
+/* =====================================================
+   16. MOVIMENTO REDUZIDO
+===================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .pagina-explorar *,
+  .pagina-explorar *::before,
+  .pagina-explorar *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}

@@ -1,0 +1,366 @@
+/* ============================================
+   PLURALÊ — NEON PLAYGROUND
+   IDENTIDADE VISUAL GLOBAL
+============================================ */
+
+/* FONTES */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+
+/* ============================================
+   1. DESIGN SYSTEM — CORES E VARIÁVEIS
+============================================ */
+
+:root {
+  /* CORES PRINCIPAIS */
+
+  --cor-uva: #392052;
+  --cor-roxo-neon: #A855F7;
+  --cor-pink: #FF4F87;
+  --cor-laranja: #FFB547;
+  --cor-lima: #E8FF63;
+  --cor-menta: #48DCC0;
+
+  /* CORES DE COMPATIBILIDADE */
+
+  --cor-principal: #392052;
+  --cor-lilas: #A855F7;
+  --cor-coral: #FF4F87;
+  --cor-amarelo: #FFB547;
+  --cor-verde: #48DCC0;
+  --cor-pessego: #FFB58A;
+
+  /* FUNDOS */
+
+  --cor-fundo: #FFF8F3;
+  --cor-branco: #FFFFFF;
+  --cor-fundo-escuro: #241331;
+  --cor-fundo-lilas: #F3E9FF;
+  --cor-fundo-pink: #FFF0F5;
+  --cor-fundo-menta: #E9FFF8;
+  --cor-fundo-amarelo: #FFF9DF;
+
+  /* TEXTOS */
+
+  --cor-texto: #392D45;
+  --cor-texto-suave: #81758B;
+  --cor-texto-claro: #FFFFFF;
+  --cor-borda: #E9DFF0;
+
+  /* TIPOGRAFIA */
+
+  --fonte-titulos: 'Space Grotesk', sans-serif;
+  --fonte-textos: 'Inter', sans-serif;
+
+  /* ESPAÇAMENTOS */
+
+  --espaco-xs: 4px;
+  --espaco-sm: 8px;
+  --espaco-md: 16px;
+  --espaco-lg: 24px;
+  --espaco-xl: 32px;
+  --espaco-2xl: 48px;
+  --espaco-3xl: 64px;
+
+  /* BORDAS */
+
+  --raio-pequeno: 12px;
+  --raio-medio: 20px;
+  --raio-grande: 30px;
+  --raio-extra: 40px;
+  --raio-circular: 999px;
+
+  /* SOMBRAS */
+
+  --sombra-suave:
+    0 6px 20px rgba(57, 32, 82, 0.08);
+
+  --sombra-card:
+    0 12px 28px rgba(57, 32, 82, 0.12);
+
+  --sombra-destaque:
+    0 12px 30px rgba(168, 85, 247, 0.22);
+
+  --sombra-neon-pink:
+    0 8px 25px rgba(255, 79, 135, 0.25);
+
+  --sombra-neon-lima:
+    0 8px 25px rgba(232, 255, 99, 0.20);
+
+  /* GRADIENTES */
+
+  --gradiente-principal:
+    linear-gradient(135deg, #A855F7, #FF4F87);
+
+  --gradiente-neon:
+    linear-gradient(135deg, #A855F7, #FF4F87, #FFB547);
+
+  --gradiente-colorido:
+    linear-gradient(
+      135deg,
+      #A855F7,
+      #FF4F87,
+      #FFB547,
+      #E8FF63,
+      #48DCC0
+    );
+
+  --gradiente-fundo:
+    linear-gradient(
+      135deg,
+      #FFF8F3 0%,
+      #F7EEFF 50%,
+      #FFF0F5 100%
+    );
+
+  /* TRANSIÇÕES */
+
+  --transicao-rapida: 0.2s ease;
+  --transicao-padrao: 0.3s ease;
+  --transicao-suave: 0.45s ease;
+}
+
+
+/* ============================================
+   2. RESET GLOBAL
+============================================ */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 110px;
+  min-width: 320px;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+
+  font-family: var(--fonte-textos);
+  font-size: 16px;
+  line-height: 1.6;
+
+  color: var(--cor-texto);
+  background-color: var(--cor-fundo);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+
+/* ============================================
+   3. TIPOGRAFIA GLOBAL
+============================================ */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--fonte-titulos);
+  color: var(--cor-uva);
+  line-height: 1.15;
+  font-weight: 700;
+  letter-spacing: -0.035em;
+}
+
+h1 {
+  font-size: clamp(2.5rem, 6vw, 5rem);
+}
+
+h2 {
+  font-size: clamp(2rem, 4vw, 3.5rem);
+}
+
+h3 {
+  font-size: clamp(1.35rem, 2.5vw, 2rem);
+}
+
+p {
+  line-height: 1.7;
+}
+
+
+/* ============================================
+   4. LINKS
+============================================ */
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: color var(--transicao-rapida);
+}
+
+
+/* ============================================
+   5. BOTÕES E CAMPOS
+============================================ */
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+input,
+textarea,
+select {
+  max-width: 100%;
+}
+
+
+/* ============================================
+   6. IMAGENS E MÍDIA
+============================================ */
+
+img,
+picture,
+video,
+svg {
+  max-width: 100%;
+}
+
+img,
+picture,
+video {
+  display: block;
+}
+
+img {
+  height: auto;
+}
+
+
+/* ============================================
+   7. SELEÇÃO DE TEXTO
+============================================ */
+
+::selection {
+  background: var(--cor-lima);
+  color: var(--cor-uva);
+}
+
+
+/* ============================================
+   8. ACESSIBILIDADE
+============================================ */
+
+:focus-visible {
+  outline: 3px solid var(--cor-roxo-neon);
+  outline-offset: 4px;
+}
+
+
+/* ============================================
+   9. UTILITÁRIOS VISUAIS
+============================================ */
+
+.texto-gradiente {
+  background: var(--gradiente-principal);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.fundo-neon {
+  background: var(--gradiente-neon);
+}
+
+.efeito-vidro {
+  background: rgba(255, 255, 255, 0.78);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  box-shadow: var(--sombra-suave);
+
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+
+/* ============================================
+   10. ANIMAÇÕES
+============================================ */
+
+@keyframes flutuar {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes pulsar-neon {
+  0%, 100% {
+    box-shadow: 0 0 0 rgba(168, 85, 247, 0);
+  }
+
+  50% {
+    box-shadow: 0 0 22px rgba(168, 85, 247, 0.25);
+  }
+}
+
+@keyframes entrada-suave {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+/* ============================================
+   11. RESPONSIVIDADE GLOBAL
+============================================ */
+
+@media (max-width: 768px) {
+  html {
+    scroll-padding-top: 85px;
+  }
+
+  body {
+    font-size: 15px;
+    line-height: 1.55;
+  }
+}
+
+
+/* ============================================
+   12. MOVIMENTO REDUZIDO
+============================================ */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+

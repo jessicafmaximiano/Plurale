@@ -1,0 +1,600 @@
+.pagina-login {
+  min-height: 65vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 50px 20px;
+  background-color: #FFF8F3;
+}
+
+.cartao-login {
+  width: 100%;
+  max-width: 460px;
+  padding: 40px;
+  background-color: #FFFFFF;
+  border: 2px solid #392052;
+  border-radius: 24px;
+  box-shadow: 6px 6px 0 #392052;
+}
+
+.etiqueta-login {
+  display: inline-block;
+  margin-bottom: 15px;
+  color: #A855F7;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.cartao-login h1 {
+  margin-bottom: 12px;
+  color: #392052;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 28px;
+}
+
+.descricao-login {
+  margin-bottom: 30px;
+  color: #666666;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.formulario-login {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.campo-login {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.campo-login label {
+  color: #392052;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.campo-login input {
+  width: 100%;
+  padding: 14px 16px;
+  border: 2px solid #E5DCEB;
+  border-radius: 12px;
+  outline: none;
+  font-size: 15px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.campo-login input:focus {
+  border-color: #A855F7;
+  box-shadow: 0 0 0 3px rgba(168, 85, 247, 0.12);
+}
+
+.recuperar-senha-login {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: -10px;
+}
+
+.recuperar-senha-login a {
+  color: #A855F7;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.recuperar-senha-login a:hover {
+  color: #FF4F87;
+  text-decoration: underline;
+}
+
+.formulario-login button {
+  width: 100%;
+  padding: 15px;
+  margin-top: 0;
+  border: 2px solid #392052;
+  border-radius: 12px;
+  background-color: #392052;
+  color: #FFFFFF;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+.formulario-login button:hover {
+  background-color: #A855F7;
+  transform: translateY(-2px);
+}
+
+.formulario-login button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.mensagem-login {
+  margin-top: 20px;
+  padding: 12px;
+  border-radius: 10px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.mensagem-login.sucesso {
+  background-color: #E5F5EF;
+  color: #176B4A;
+}
+
+/* ========================================
+   PLURALÊ — LOGIN
+   IDENTIDADE NEON PLAYGROUND
+======================================== */
+
+.pagina-login {
+  min-height: 75vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 70px 6%;
+  background-color: #FFF8F3;
+  overflow: hidden;
+}
+
+.conteudo-login {
+  position: relative;
+  width: 100%;
+  max-width: 1180px;
+  display: grid;
+  grid-template-columns: 1fr 0.85fr;
+  align-items: center;
+  gap: 65px;
+}
+
+/* ========================================
+   ÁREA VISUAL
+======================================== */
+
+.visual-login {
+  position: relative;
+  min-height: 510px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 35px 10px 35px 15px;
+}
+
+.etiqueta-visual-login {
+  position: relative;
+  z-index: 2;
+  width: fit-content;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 10px 16px;
+  margin-bottom: 28px;
+  border: 2px solid #392052;
+  border-radius: 30px;
+  background-color: #E8FF63;
+  color: #392052;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+}
+
+.ponto-etiqueta-login {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: #FF4F87;
+}
+
+.visual-login h1 {
+  position: relative;
+  z-index: 2;
+  margin: 0 0 24px;
+  color: #392052;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(42px, 5vw, 65px);
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -2.5px;
+}
+
+.visual-login h1 span {
+  color: #FF4F87;
+  text-decoration: underline;
+  text-decoration-color: #E8FF63;
+  text-decoration-thickness: 8px;
+  text-underline-offset: 5px;
+}
+
+.texto-visual-login {
+  position: relative;
+  z-index: 2;
+  max-width: 440px;
+  margin: 0;
+  color: #5F5368;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* ========================================
+   ELEMENTOS DECORATIVOS
+======================================== */
+
+.decoracao-login {
+  position: absolute;
+  z-index: 0;
+  border: 2px solid #392052;
+}
+
+.decoracao-login-um {
+  top: 45px;
+  right: 35px;
+  width: 105px;
+  height: 105px;
+  border-radius: 50%;
+  background-color: #A855F7;
+  box-shadow: 5px 5px 0 #392052;
+}
+
+.decoracao-login-dois {
+  right: 75px;
+  bottom: 95px;
+  width: 65px;
+  height: 65px;
+  border-radius: 18px;
+  background-color: #FFB547;
+  box-shadow: 4px 4px 0 #392052;
+  transform: rotate(15deg);
+}
+
+.cartao-visual-login {
+  position: relative;
+  z-index: 2;
+  width: fit-content;
+  max-width: 380px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 18px 22px;
+  margin-top: 38px;
+  border: 2px solid #392052;
+  border-radius: 18px;
+  background-color: #FFFFFF;
+  box-shadow: 5px 5px 0 #392052;
+  transform: rotate(-2deg);
+}
+
+.icone-visual-login {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #392052;
+  border-radius: 14px;
+  background-color: #E8FF63;
+  color: #392052;
+  font-size: 30px;
+}
+
+.cartao-visual-login strong {
+  display: block;
+  margin-bottom: 5px;
+  color: #392052;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 15px;
+}
+
+.cartao-visual-login p {
+  margin: 0;
+  color: #766B7E;
+  font-size: 12px;
+}
+
+.texto-decorativo-login {
+  position: relative;
+  z-index: 2;
+  margin-top: 45px;
+  color: #A855F7;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+/* ========================================
+   CARTÃO DE LOGIN
+======================================== */
+
+.cartao-login {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  padding: 42px;
+  border: 2px solid #392052;
+  border-radius: 26px;
+  background-color: #FFFFFF;
+  box-shadow: 8px 8px 0 #392052;
+}
+
+.etiqueta-login {
+  display: inline-block;
+  padding: 8px 13px;
+  margin-bottom: 20px;
+  border: 1.5px solid #392052;
+  border-radius: 8px;
+  background-color: #E8FF63;
+  color: #392052;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+}
+
+.cartao-login h2 {
+  margin: 0 0 12px;
+  color: #392052;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: -0.8px;
+}
+
+.descricao-login {
+  margin: 0 0 30px;
+  color: #766B7E;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* ========================================
+   FORMULÁRIO
+======================================== */
+
+.formulario-login {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.campo-login {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.campo-login label {
+  color: #392052;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.campo-login input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 15px 16px;
+  border: 2px solid #DCCFE5;
+  border-radius: 12px;
+  outline: none;
+  background-color: #FFFCFA;
+  color: #392052;
+  font-family: inherit;
+  font-size: 14px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.campo-login input::placeholder {
+  color: #A79BAE;
+}
+
+.campo-login input:focus {
+  border-color: #A855F7;
+  box-shadow: 3px 3px 0 rgba(168, 85, 247, 0.2);
+}
+
+/* ========================================
+   RECUPERAÇÃO DE SENHA
+======================================== */
+
+.recuperar-senha-login {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: -8px;
+}
+
+.recuperar-senha-login a {
+  color: #A855F7;
+  font-size: 13px;
+  font-weight: 800;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.recuperar-senha-login a:hover {
+  color: #FF4F87;
+  text-decoration: underline;
+}
+
+/* ========================================
+   BOTÃO ENTRAR
+======================================== */
+
+.formulario-login button {
+  width: 100%;
+  padding: 16px;
+  margin-top: 3px;
+  border: 2px solid #392052;
+  border-radius: 12px;
+  background-color: #FF4F87;
+  box-shadow: 4px 4px 0 #392052;
+  color: #392052;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s, background-color 0.2s;
+}
+
+.formulario-login button:hover {
+  background-color: #E8FF63;
+  box-shadow: 2px 2px 0 #392052;
+  transform: translate(2px, 2px);
+}
+
+.formulario-login button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: 4px 4px 0 #392052;
+}
+
+/* ========================================
+   MENSAGENS
+======================================== */
+
+.mensagem-login {
+  margin-top: 22px;
+  padding: 13px 15px;
+  border: 1.5px solid;
+  border-radius: 12px;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.mensagem-login.sucesso {
+  border-color: #48DCC0;
+  background-color: #E5F8F2;
+  color: #176B4A;
+}
+
+.mensagem-login.erro {
+  border-color: #FF4F87;
+  background-color: #FFF0F3;
+  color: #A12626;
+}
+
+.mensagem-login.aviso {
+  border-color: #FFB547;
+  background-color: #FFF4D6;
+  color: #795A16;
+}
+
+/* ========================================
+   CADASTRO
+======================================== */
+
+.link-cadastro-login {
+  margin: 28px 0 0;
+  color: #766B7E;
+  font-size: 13px;
+  line-height: 1.7;
+  text-align: center;
+}
+
+.link-cadastro-login a {
+  color: #A855F7;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.link-cadastro-login a:hover {
+  color: #FF4F87;
+  text-decoration: underline;
+}
+
+/* ========================================
+   RESPONSIVIDADE
+======================================== */
+
+@media (max-width: 950px) {
+  .conteudo-login {
+    max-width: 620px;
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .visual-login {
+    min-height: auto;
+    padding: 25px 10px;
+  }
+
+  .visual-login h1 {
+    font-size: 48px;
+  }
+
+  .decoracao-login-um {
+    top: 20px;
+    right: 25px;
+    width: 75px;
+    height: 75px;
+  }
+
+  .decoracao-login-dois {
+    right: 35px;
+    bottom: 20px;
+    width: 48px;
+    height: 48px;
+  }
+
+  .cartao-visual-login {
+    margin-top: 28px;
+  }
+
+  .texto-decorativo-login {
+    margin-top: 30px;
+  }
+}
+
+@media (max-width: 520px) {
+  .pagina-login {
+    padding: 40px 20px 55px;
+  }
+
+  .visual-login {
+    padding: 15px 3px;
+  }
+
+  .visual-login h1 {
+    font-size: 39px;
+    letter-spacing: -1.5px;
+  }
+
+  .texto-visual-login {
+    font-size: 14px;
+  }
+
+  .decoracao-login-um {
+    top: 15px;
+    right: 5px;
+    width: 55px;
+    height: 55px;
+  }
+
+  .decoracao-login-dois {
+    display: none;
+  }
+
+  .cartao-login {
+    padding: 30px 23px;
+    border-radius: 21px;
+    box-shadow: 6px 6px 0 #392052;
+  }
+
+  .cartao-login h2 {
+    font-size: 26px;
+  }
+
+  .cartao-visual-login {
+    padding: 14px;
+  }
+
+  .texto-decorativo-login {
+    font-size: 9px;
+  }
+}

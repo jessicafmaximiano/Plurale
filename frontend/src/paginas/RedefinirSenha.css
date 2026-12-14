@@ -1,0 +1,424 @@
+/* =========================================
+   PLURALÊ — REDEFINIÇÃO DE SENHA
+   IDENTIDADE VISUAL: NEON PLAYGROUND
+========================================= */
+
+.pagina-redefinir-senha {
+  width: 100%;
+  min-height: 750px;
+  padding: 75px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: #fff8f3;
+  position: relative;
+}
+
+/* TEXTURA DECORATIVA DO FUNDO */
+
+.pagina-redefinir-senha::before {
+  content: "";
+  position: absolute;
+  width: 420px;
+  height: 420px;
+  top: -180px;
+  right: -100px;
+  background: #f3e9ff;
+  border-radius: 50%;
+  opacity: 0.8;
+}
+
+.pagina-redefinir-senha::after {
+  content: "";
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  bottom: -160px;
+  left: -100px;
+  background: #ffe1eb;
+  border-radius: 50%;
+  opacity: 0.7;
+}
+
+/* COMPOSIÇÃO PRINCIPAL */
+
+.conteudo-redefinicao {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 1250px;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 85px;
+}
+
+/* =========================================
+   LADO VISUAL
+========================================= */
+
+.visual-redefinicao {
+  position: relative;
+  padding: 25px 0;
+}
+
+.etiqueta-redefinicao {
+  display: inline-block;
+  padding: 12px 20px;
+  margin-bottom: 30px;
+  color: #392052;
+  background: #e8ff63;
+  border: 1.5px solid #392052;
+  border-radius: 30px;
+  font-size: 0.78rem;
+  font-weight: 900;
+  letter-spacing: 0.7px;
+  box-shadow: 3px 4px 0 #392052;
+}
+
+.visual-redefinicao h1 {
+  max-width: 620px;
+  margin: 0 0 25px;
+  color: #392052;
+  font-size: clamp(2.8rem, 5vw, 4.5rem);
+  font-weight: 900;
+  line-height: 1.08;
+  letter-spacing: -2.5px;
+}
+
+.visual-redefinicao h1 span {
+  display: block;
+  color: #a855f7;
+}
+
+.texto-visual-redefinicao {
+  max-width: 540px;
+  margin-bottom: 35px;
+  color: #786d80;
+  font-size: 1.08rem;
+  line-height: 1.9;
+}
+
+/* ELEMENTOS DECORATIVOS */
+
+.elementos-redefinicao {
+  position: relative;
+  min-height: 175px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.forma-redefinicao {
+  width: 58px;
+  height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #392052;
+  border: 2px solid #392052;
+  border-radius: 18px;
+  font-size: 1.7rem;
+  font-weight: 900;
+  box-shadow: 4px 5px 0 #392052;
+}
+
+.forma-redefinicao.forma-roxa {
+  position: absolute;
+  top: 0;
+  left: 5%;
+  background: #a855f7;
+  transform: rotate(-12deg);
+}
+
+.forma-redefinicao.forma-rosa {
+  position: absolute;
+  top: 10px;
+  right: 8%;
+  background: #ff4f87;
+  transform: rotate(10deg);
+}
+
+.forma-redefinicao.forma-verde {
+  position: absolute;
+  bottom: 5px;
+  left: 18%;
+  background: #48dcc0;
+  transform: rotate(8deg);
+}
+
+.cartao-redefinicao-decorativo {
+  width: min(100%, 370px);
+  min-height: 105px;
+  padding: 20px 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 9px;
+  color: #392052;
+  background: #e8ff63;
+  border: 2px solid #392052;
+  border-radius: 20px;
+  box-shadow: 6px 7px 0 #392052;
+  transform: rotate(-2deg);
+}
+
+.cartao-redefinicao-decorativo span {
+  font-size: 0.8rem;
+  font-weight: 900;
+  letter-spacing: 1px;
+}
+
+.cartao-redefinicao-decorativo strong {
+  font-size: 1.05rem;
+  font-weight: 800;
+}
+
+.assinatura-redefinicao {
+  display: inline-block;
+  margin-top: 25px;
+  color: #75657f;
+  font-size: 0.9rem;
+  font-weight: 800;
+}
+
+/* =========================================
+   CARTÃO DO FORMULÁRIO
+========================================= */
+
+.card-redefinir-senha {
+  width: 100%;
+  max-width: 480px;
+  justify-self: center;
+  padding: 42px;
+  background: #ffffff;
+  border: 2px solid #392052;
+  border-radius: 28px;
+  box-shadow: 9px 10px 0 #392052;
+  position: relative;
+}
+
+.selo-redefinicao {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 9px 17px;
+  margin-bottom: 25px;
+  color: #ffffff;
+  background: linear-gradient(135deg, #a855f7, #ff4f87);
+  border: 1.5px solid #392052;
+  border-radius: 30px;
+  font-size: 0.78rem;
+  font-weight: 900;
+  letter-spacing: 1.5px;
+}
+
+.card-redefinir-senha h2 {
+  margin-bottom: 16px;
+  color: #392052;
+  font-size: clamp(1.8rem, 3vw, 2.25rem);
+  font-weight: 900;
+  line-height: 1.15;
+  letter-spacing: -1px;
+}
+
+.card-redefinir-senha p {
+  margin-bottom: 30px;
+  color: #786d80;
+  font-size: 0.98rem;
+  line-height: 1.7;
+}
+
+/* FORMULÁRIO */
+
+.card-redefinir-senha form {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.card-redefinir-senha label {
+  margin-top: 5px;
+  color: #392052;
+  font-size: 0.95rem;
+  font-weight: 800;
+}
+
+.card-redefinir-senha input {
+  width: 100%;
+  padding: 16px;
+  color: #392052;
+  background: #fffafc;
+  border: 2px solid #d9cce5;
+  border-radius: 13px;
+  outline: none;
+  font-size: 1rem;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.card-redefinir-senha input::placeholder {
+  color: #a69baa;
+}
+
+.card-redefinir-senha input:focus {
+  border-color: #a855f7;
+  box-shadow: 0 0 0 4px rgba(168, 85, 247, 0.13);
+}
+
+/* DICA DE SENHA */
+
+.dica-senha {
+  color: #8b7c94;
+  font-size: 0.84rem;
+  line-height: 1.5;
+}
+
+/* BOTÃO */
+
+.card-redefinir-senha button {
+  width: 100%;
+  min-height: 57px;
+  margin-top: 12px;
+  padding: 14px 18px;
+  color: #392052;
+  background: #ff4f87;
+  border: 2px solid #392052;
+  border-radius: 14px;
+  box-shadow: 4px 5px 0 #392052;
+  font-size: 0.98rem;
+  font-weight: 900;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card-redefinir-senha button:hover:not(:disabled) {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 3px 0 #392052;
+}
+
+.card-redefinir-senha button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+/* MENSAGENS */
+
+.mensagem-redefinicao,
+.erro-redefinicao {
+  margin-top: 24px;
+  padding: 16px;
+  border-radius: 14px;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.mensagem-redefinicao {
+  color: #176b50;
+  background: #e5faf2;
+  border: 1.5px solid #48b995;
+}
+
+.erro-redefinicao {
+  color: #a52e45;
+  background: #fff0f2;
+  border: 1.5px solid #ff9bad;
+}
+
+/* VOLTAR AO LOGIN */
+
+.voltar-login-redefinicao {
+  display: block;
+  margin-top: 28px;
+  color: #8b45c7;
+  font-size: 0.95rem;
+  font-weight: 900;
+  text-align: center;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.voltar-login-redefinicao:hover {
+  color: #ff4f87;
+}
+
+/* =========================================
+   RESPONSIVIDADE
+========================================= */
+
+@media (max-width: 950px) {
+  .conteudo-redefinicao {
+    grid-template-columns: 1fr;
+    gap: 45px;
+    max-width: 600px;
+  }
+
+  .visual-redefinicao {
+    text-align: center;
+  }
+
+  .visual-redefinicao h1 {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .texto-visual-redefinicao {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .elementos-redefinicao {
+    max-width: 450px;
+    margin: 0 auto;
+  }
+
+  .assinatura-redefinicao {
+    margin-top: 20px;
+  }
+}
+
+@media (max-width: 520px) {
+  .pagina-redefinir-senha {
+    min-height: auto;
+    padding: 45px 20px 60px;
+  }
+
+  .conteudo-redefinicao {
+    gap: 35px;
+  }
+
+  .visual-redefinicao h1 {
+    font-size: 2.65rem;
+    letter-spacing: -1.5px;
+  }
+
+  .texto-visual-redefinicao {
+    font-size: 0.98rem;
+  }
+
+  .elementos-redefinicao {
+    min-height: 145px;
+  }
+
+  .cartao-redefinicao-decorativo {
+    max-width: 290px;
+  }
+
+  .forma-redefinicao {
+    width: 46px;
+    height: 46px;
+    font-size: 1.3rem;
+  }
+
+  .card-redefinir-senha {
+    padding: 30px 23px;
+    border-radius: 23px;
+    box-shadow: 6px 7px 0 #392052;
+  }
+
+  .card-redefinir-senha h2 {
+    font-size: 1.85rem;
+  }
+}

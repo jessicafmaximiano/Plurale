@@ -1,0 +1,35 @@
+﻿# Configurações locais e segredos
+.env
+.env.*
+!.env.example
+application.properties
+application-local.properties
+
+# Java / Maven / Spring Boot
+**/target/
+**/build/
+*.class
+*.jar
+*.war
+
+# React / Node / Vite
+**/node_modules/
+**/dist/
+**/.vite/
+
+# Uploads e arquivos gerados
+**/uploads/
+**/uploads-*/
+*.log
+
+# IDE e sistema operacional
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Arquivos temporários
+*.tmp
+*.bak

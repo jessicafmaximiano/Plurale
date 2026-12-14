@@ -1,0 +1,1415 @@
+/* =====================================================
+   PLURALÊ — PÁGINA INICIAL
+   IDENTIDADE VISUAL: NEON PLAYGROUND
+===================================================== */
+
+
+/* =====================================================
+   1. CONFIGURAÇÕES GERAIS
+===================================================== */
+
+.pagina-inicial {
+  width: 100%;
+  overflow: hidden;
+  background: var(--cor-fundo, #FFF8F3);
+  color: var(--cor-texto, #392D45);
+}
+
+.pagina-inicial section {
+  width: 100%;
+}
+
+.pagina-inicial h1,
+.pagina-inicial h2,
+.pagina-inicial h3 {
+  font-family: var(--fonte-titulos, 'Space Grotesk', sans-serif);
+  color: var(--cor-uva, #392052);
+}
+
+.pagina-inicial p {
+  font-family: var(--fonte-textos, 'Inter', sans-serif);
+}
+
+.pagina-inicial a {
+  text-decoration: none;
+}
+
+.pagina-inicial .etiqueta-secao {
+  display: inline-block;
+  margin-bottom: 15px;
+  color: var(--cor-roxo-neon, #A855F7);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+
+/* =====================================================
+   2. HERO — APRESENTAÇÃO
+===================================================== */
+
+.hero {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr);
+  align-items: center;
+  gap: 55px;
+  min-height: 620px;
+  padding: 75px 7%;
+  background:
+    radial-gradient(
+      circle at 85% 20%,
+      rgba(255, 181, 71, 0.13),
+      transparent 25%
+    ),
+    var(--cor-fundo, #FFF8F3);
+}
+
+.hero-conteudo {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 650px;
+}
+
+.hero-etiqueta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 22px;
+  padding: 9px 15px;
+  border: 1.5px solid #392052;
+  border-radius: 50px;
+  background: #E8FF63;
+  color: #392052;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  max-width: 680px;
+  margin: 0 0 24px;
+  font-size: clamp(42px, 5.2vw, 68px);
+  line-height: 1.08;
+  font-weight: 800;
+  letter-spacing: -0.055em;
+}
+
+.hero h1 span {
+  color: #A855F7;
+}
+
+.hero-descricao {
+  max-width: 570px;
+  margin: 0 0 22px;
+  color: var(--cor-texto-suave, #81758B);
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.hero-acoes {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 18px;
+  margin-top: 28px;
+}
+
+.hero-mensagem {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 30px;
+  color: #65586E;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.hero-mensagem span {
+  color: #A855F7;
+  font-size: 20px;
+}
+
+
+/* =====================================================
+   3. BOTÕES
+===================================================== */
+
+.pagina-inicial .botao {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 50px;
+  padding: 13px 25px;
+  border: 2px solid transparent;
+  border-radius: 13px;
+  font-family: var(--fonte-textos, 'Inter', sans-serif);
+  font-size: 14px;
+  font-weight: 800;
+  text-align: center;
+  transition:
+    transform 0.25s ease,
+    background 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.pagina-inicial .botao:hover {
+  transform: translateY(-3px);
+}
+
+.pagina-inicial .botao-principal {
+  background: #FF4F87;
+  color: #392052;
+  box-shadow: 5px 5px 0 #392052;
+}
+
+.pagina-inicial .botao-principal:hover {
+  background: #E8FF63;
+}
+
+.pagina-inicial .botao-secundario {
+  border-color: #392052;
+  background: #A855F7;
+  color: #FFFFFF;
+  box-shadow: 5px 5px 0 #392052;
+}
+
+.pagina-inicial .botao-secundario:hover {
+  background: #392052;
+  color: #FFFFFF;
+}
+
+
+/* =====================================================
+   4. ILUSTRAÇÃO DO HERO — ILHA DO GOVERNADOR
+===================================================== */
+
+.hero-visual {
+  position: relative;
+  grid-column: 2;
+  grid-row: 1;
+  min-width: 0;
+  min-height: 500px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 25px 10px;
+  isolation: isolate;
+}
+
+.hero-visual::before {
+  content: "";
+  position: absolute;
+  z-index: -2;
+  width: 390px;
+  height: 390px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    #F3E9FF 0%,
+    #FFF0F5 65%,
+    transparent 72%
+  );
+}
+
+.hero-forma {
+  display: none;
+}
+
+
+/* SOL E NUVENS */
+
+.ilha-sol {
+  position: absolute;
+  z-index: -1;
+  top: 25px;
+  right: 12%;
+  width: 95px;
+  height: 95px;
+  border-radius: 50%;
+  background: #FFB547;
+  box-shadow: 0 0 0 15px rgba(255, 181, 71, 0.12);
+}
+
+.ilha-nuvem {
+  position: absolute;
+  width: 75px;
+  height: 25px;
+  border-radius: 30px;
+  background: #FFFFFF;
+  opacity: 0.85;
+}
+
+.ilha-nuvem-um {
+  top: 75px;
+  left: 7%;
+}
+
+.ilha-nuvem-dois {
+  right: 2%;
+  bottom: 135px;
+  transform: scale(0.7);
+}
+
+
+/* MAPA ILUSTRADO */
+
+.ilha-mapa {
+  position: relative;
+  z-index: 1;
+  width: min(100%, 420px);
+  padding: 12px 12px 19px;
+  border: 3px solid #392052;
+  border-radius: 28px;
+  background: #FFFFFF;
+  box-shadow: 9px 9px 0 #392052;
+  transform: rotate(-3deg);
+  transition: transform 0.3s ease;
+}
+
+.ilha-mapa:hover {
+  transform: rotate(0deg) translateY(-5px);
+}
+
+.ilha-mapa svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.ilha-mapa-titulo {
+  display: block;
+  margin-top: -4px;
+  color: #392052;
+  font-family: var(--fonte-titulos, 'Space Grotesk', sans-serif);
+  font-size: 24px;
+  font-weight: 800;
+  text-align: center;
+}
+
+.ilha-mapa-legenda {
+  display: block;
+  margin-top: 5px;
+  color: #81758B;
+  font-size: 9px;
+  font-weight: 900;
+  letter-spacing: 1.3px;
+  text-align: center;
+}
+
+
+/* PESSOAS DA COMUNIDADE */
+
+.ilha-pessoas {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.ilha-pessoa {
+  width: 64px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #392052;
+  border-radius: 50%;
+  background: #FFFFFF;
+  box-shadow: 4px 4px 0 #392052;
+  font-size: 35px;
+  transition: transform 0.2s ease;
+}
+
+.ilha-pessoa:hover {
+  transform: translateY(-7px) rotate(-5deg);
+}
+
+.pessoa-dois {
+  background: #FFB547;
+}
+
+.pessoa-tres {
+  background: #48DCC0;
+}
+
+.pessoa-quatro {
+  background: #FF8EAF;
+}
+
+
+/* CARTÃO DE APOIO */
+
+.ilha-apoio {
+  position: relative;
+  z-index: 2;
+  width: min(360px, 95%);
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-top: 10px;
+  padding: 15px 19px;
+  border: 2px solid #392052;
+  border-radius: 12px;
+  background: #E8FF63;
+  box-shadow: 5px 5px 0 #392052;
+}
+
+.ilha-apoio > span {
+  color: #FF4F87;
+  font-size: 34px;
+  line-height: 1;
+}
+
+.ilha-apoio strong,
+.ilha-apoio small {
+  display: block;
+}
+
+.ilha-apoio strong {
+  color: #392052;
+  font-family: var(--fonte-titulos, 'Space Grotesk', sans-serif);
+  font-size: 14px;
+}
+
+.ilha-apoio small {
+  margin-top: 3px;
+  color: #65586E;
+  font-size: 11px;
+}
+
+
+/* ADESIVOS DECORATIVOS */
+
+.hero-adesivo {
+  position: absolute;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #392052;
+  border-radius: 14px;
+  background: #FF4F87;
+  color: #392052;
+  font-weight: 900;
+  box-shadow: 4px 4px 0 #392052;
+}
+
+.hero-adesivo-um {
+  top: 55px;
+  left: 0;
+  width: 48px;
+  height: 48px;
+  font-size: 28px;
+}
+
+.hero-adesivo-dois {
+  right: 0;
+  bottom: 70px;
+  width: 48px;
+  height: 48px;
+  background: #48DCC0;
+  font-size: 28px;
+}
+
+.hero-adesivo-tres {
+  top: 5px;
+  right: 0;
+  padding: 10px 15px;
+  background: #E8FF63;
+  font-size: 13px;
+  transform: rotate(7deg);
+}
+
+
+/* =====================================================
+   5. SEÇÃO NOSSA ILHA
+===================================================== */
+
+.secao-ilha {
+  position: relative;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  align-items: center;
+  gap: 55px;
+  padding: 85px 7%;
+  background:
+    radial-gradient(
+      circle at 95% 5%,
+      rgba(72, 220, 192, 0.17),
+      transparent 27%
+    ),
+    #F3E9FF;
+}
+
+.secao-ilha::before {
+  content: "✳";
+  position: absolute;
+  top: 15px;
+  left: -25px;
+  color: rgba(168, 85, 247, 0.12);
+  font-size: 150px;
+  pointer-events: none;
+}
+
+.ilha-conteudo {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 530px;
+  justify-self: end;
+}
+
+.ilha-conteudo .etiqueta-secao {
+  margin-bottom: 17px;
+}
+
+.ilha-conteudo h2 {
+  margin: 0 0 20px;
+  color: #392052;
+  font-size: clamp(34px, 4vw, 48px);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -1.5px;
+}
+
+.ilha-conteudo h2 span {
+  color: #A855F7;
+}
+
+.ilha-conteudo > p {
+  margin: 0 0 16px;
+  color: #65586E;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.ilha-local-tag {
+  width: fit-content;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 25px;
+  padding: 11px 15px;
+  border: 1.5px solid #392052;
+  border-radius: 50px;
+  background: #FFFFFF;
+  color: #392052;
+  font-size: 12px;
+  font-weight: 800;
+  box-shadow: 3px 3px 0 #392052;
+}
+
+
+/* CARDS DE PROPÓSITO */
+
+.ilha-beneficios {
+  width: 100%;
+  max-width: 600px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.ilha-beneficio {
+  min-width: 0;
+  min-height: 190px;
+  padding: 23px;
+  border: 2px solid #392052;
+  border-radius: 13px;
+  box-shadow: 5px 5px 0 #392052;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.ilha-beneficio:hover {
+  transform: translate(-3px, -4px);
+  box-shadow: 9px 9px 0 #392052;
+}
+
+.ilha-beneficio > span {
+  display: block;
+  margin-bottom: 15px;
+  font-size: 34px;
+}
+
+.ilha-beneficio h3 {
+  margin: 0 0 9px;
+  color: #392052;
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.ilha-beneficio p {
+  margin: 0;
+  color: #65586E;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.beneficio-roxo {
+  background: #DCC2FF;
+}
+
+.beneficio-rosa {
+  background: #FFD3E1;
+}
+
+.beneficio-menta {
+  background: #C5F7E9;
+}
+
+.beneficio-amarelo {
+  background: #FFF0B8;
+}
+
+
+/* =====================================================
+   6. TÍTULOS DAS SEÇÕES
+===================================================== */
+
+.titulo-secao {
+  width: 100%;
+  max-width: 850px;
+  margin: 0 auto 48px;
+  text-align: center;
+}
+
+.titulo-secao .etiqueta-secao {
+  display: block;
+  margin-bottom: 15px;
+}
+
+.titulo-secao h2 {
+  margin: 0 0 15px;
+  color: #392052;
+  font-size: clamp(32px, 4vw, 48px);
+  line-height: 1.15;
+  letter-spacing: -0.04em;
+}
+
+.titulo-secao h2 span {
+  color: #A855F7;
+}
+
+.titulo-secao p {
+  max-width: 650px;
+  margin: 0 auto;
+  color: #81758B;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+
+/* =====================================================
+   7. CATEGORIAS
+===================================================== */
+
+.secao-categorias {
+  width: 100%;
+  padding: 85px 7%;
+  background: #FFF8F3;
+}
+
+.grade-categorias {
+  width: 100%;
+  max-width: 1240px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.card-categoria {
+  position: relative;
+  min-width: 0;
+  min-height: 210px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 25px;
+  border: 2px solid #392052;
+  border-radius: 20px;
+  color: #392052;
+  box-shadow: 6px 6px 0 #392052;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.card-categoria:hover {
+  transform: translate(-4px, -5px);
+  box-shadow: 10px 10px 0 #392052;
+}
+
+.categoria-beleza {
+  background: #FFD3E1;
+}
+
+.categoria-moda {
+  background: #DCC2FF;
+}
+
+.categoria-alimentacao {
+  background: #C5F7E9;
+}
+
+.categoria-servicos {
+  background: #FFF0B8;
+}
+
+.categoria-icone {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+  border: 2px solid #392052;
+  border-radius: 14px;
+  background: #FFFFFF;
+  color: #392052;
+  font-size: 25px;
+}
+
+.card-categoria h3 {
+  margin: 0 0 12px;
+  color: #392052;
+  font-family: var(--fonte-titulos, 'Space Grotesk', sans-serif);
+  font-size: clamp(17px, 1.7vw, 23px);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.5px;
+}
+
+.categoria-link {
+  margin-top: auto;
+  color: #392052;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+
+/* =====================================================
+   8. NEGÓCIOS EM DESTAQUE
+===================================================== */
+
+.secao-destaques {
+  padding: 90px 7%;
+  background: #FFF8F3;
+}
+
+.grade-negocios {
+  width: 100%;
+  max-width: 1240px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  margin: 0 auto;
+}
+
+.card-negocio {
+  min-width: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  border: 1.5px solid #E9DFF0;
+  border-radius: 18px;
+  background: #FFFFFF;
+  box-shadow: 0 8px 24px rgba(57, 32, 82, 0.07);
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.card-negocio:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 14px 30px rgba(57, 32, 82, 0.13);
+}
+
+
+/* ÁREA VISUAL DOS NEGÓCIOS */
+
+.negocio-imagem {
+  min-height: 175px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-bottom: 2px solid #392052;
+}
+
+.negocio-imagem > span {
+  width: 75px;
+  height: 75px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #392052;
+  border-radius: 22px;
+  background: #FFFFFF;
+  color: #392052;
+  font-size: 45px;
+  box-shadow: 5px 5px 0 #392052;
+  transform: rotate(-7deg);
+}
+
+.negocio-imagem-um {
+  background: #FFD3E1;
+}
+
+.negocio-imagem-dois {
+  background: #C5F7E9;
+}
+
+.negocio-imagem-tres {
+  background: #DCC2FF;
+}
+
+
+/* INFORMAÇÕES DOS NEGÓCIOS */
+
+.negocio-conteudo {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 24px;
+}
+
+.negocio-categoria {
+  display: inline-flex;
+  margin-bottom: 13px;
+  padding: 6px 10px;
+  border-radius: 50px;
+  background: #F3E9FF;
+  color: #7441A8;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.negocio-conteudo h3 {
+  margin: 0 0 10px;
+  color: #392052;
+  font-size: 22px;
+  line-height: 1.25;
+}
+
+.negocio-conteudo p {
+  margin: 0 0 15px;
+  color: #65586E;
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+.negocio-localizacao {
+  display: block;
+  margin-top: auto;
+  color: #65586E;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.negocio-demonstracao {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 5px 9px;
+  border-radius: 7px;
+  background: #FFF0F5;
+  color: #A33A68;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+
+/* BOTÃO VER TODOS */
+
+.destaques-acoes {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+
+/* =====================================================
+   9. CHAMADA PARA CADASTRO
+===================================================== */
+
+.secao-cadastro {
+  position: relative;
+  overflow: hidden;
+  padding: 90px 7%;
+  background:
+    radial-gradient(
+      circle at 90% 10%,
+      rgba(255, 79, 135, 0.22),
+      transparent 25%
+    ),
+    #392052;
+  color: #FFFFFF;
+}
+
+.secao-cadastro::before {
+  content: "✳";
+  position: absolute;
+  top: -45px;
+  right: 4%;
+  color: rgba(232, 255, 99, 0.12);
+  font-size: 190px;
+  pointer-events: none;
+}
+
+.cadastro-conteudo {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.cadastro-conteudo > span {
+  display: inline-block;
+  margin-bottom: 18px;
+  color: #E8FF63;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.cadastro-conteudo h2 {
+  max-width: 800px;
+  margin: 0 auto 20px;
+  color: #FFFFFF;
+  font-size: clamp(36px, 5vw, 58px);
+  line-height: 1.08;
+  letter-spacing: -0.045em;
+}
+
+.cadastro-conteudo h2 span {
+  color: #E8FF63;
+}
+
+.cadastro-conteudo p {
+  max-width: 700px;
+  margin: 0 auto 30px;
+  color: rgba(255, 255, 255, 0.82);
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.botao-cadastro {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 52px;
+  padding: 14px 28px;
+  border: 2px solid #E8FF63;
+  border-radius: 13px;
+  background: #E8FF63;
+  color: #392052;
+  font-size: 14px;
+  font-weight: 800;
+  box-shadow: 5px 5px 0 #FF4F87;
+  transition: all 0.25s ease;
+}
+
+.botao-cadastro:hover {
+  transform: translateY(-4px);
+  border-color: #FF4F87;
+  background: #FF4F87;
+  box-shadow: 7px 7px 0 #E8FF63;
+}
+
+
+/* DECORAÇÕES DA CHAMADA */
+
+.cadastro-decoracao {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.cadastro-decoracao span {
+  position: absolute;
+  color: #E8FF63;
+  font-size: 40px;
+  font-weight: 900;
+}
+
+.cadastro-decoracao span:nth-child(1) {
+  top: 20%;
+  left: 8%;
+  color: #FF4F87;
+}
+
+.cadastro-decoracao span:nth-child(2) {
+  right: 12%;
+  bottom: 20%;
+  color: #48DCC0;
+  font-size: 55px;
+}
+
+.cadastro-decoracao span:nth-child(3) {
+  top: 15%;
+  right: 7%;
+}
+
+
+/* =====================================================
+   10. RODAPÉ
+===================================================== */
+
+.rodape {
+  padding: 65px 7% 25px;
+  background: #241331;
+  color: #FFFFFF;
+}
+
+.rodape-conteudo {
+  width: 100%;
+  max-width: 1240px;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 0.8fr;
+  gap: 55px;
+  margin: 0 auto;
+  padding-bottom: 45px;
+}
+
+.rodape-logotipo {
+  display: inline-block;
+  margin-bottom: 14px;
+  color: #FFFFFF;
+  font-family: var(--fonte-titulos, 'Space Grotesk', sans-serif);
+  font-size: 30px;
+  font-weight: 800;
+}
+
+.rodape-logotipo span {
+  color: #FF4F87;
+}
+
+.rodape-marca p,
+.rodape-sobre p {
+  max-width: 390px;
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.rodape h3 {
+  margin: 0 0 18px;
+  color: #E8FF63;
+  font-size: 17px;
+  letter-spacing: -0.02em;
+}
+
+.rodape-links {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 13px;
+}
+
+.rodape-links a {
+  color: rgba(255, 255, 255, 0.82);
+  font-size: 13px;
+  transition:
+    color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.rodape-links a:hover {
+  color: #E8FF63;
+  transform: translateX(4px);
+}
+
+.rodape-final {
+  width: 100%;
+  max-width: 1240px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin: 0 auto;
+  padding-top: 22px;
+  border-top: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.rodape-final p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 12px;
+}
+
+
+/* =====================================================
+   11. RESPONSIVIDADE — TABLETS
+===================================================== */
+
+@media (max-width: 950px) {
+
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 25px;
+    padding: 65px 6%;
+  }
+
+  .hero-conteudo {
+    max-width: 760px;
+    margin: 0 auto;
+  }
+
+  .hero-visual {
+    grid-column: 1;
+    grid-row: auto;
+    min-height: 460px;
+    padding: 20px 5px;
+  }
+
+  .ilha-mapa {
+    width: min(100%, 370px);
+  }
+
+  .ilha-mapa-titulo {
+    font-size: 20px;
+  }
+
+  .ilha-pessoa {
+    width: 54px;
+    height: 54px;
+    font-size: 29px;
+  }
+
+  .ilha-apoio {
+    width: min(320px, 95%);
+  }
+
+  .secao-ilha {
+    grid-template-columns: 1fr;
+    gap: 38px;
+  }
+
+  .ilha-conteudo {
+    max-width: 700px;
+    justify-self: center;
+  }
+
+  .ilha-beneficios {
+    max-width: 700px;
+    justify-self: center;
+  }
+
+  .grade-categorias {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .rodape-conteudo {
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+  }
+}
+
+
+/* =====================================================
+   12. RESPONSIVIDADE — CELULARES
+===================================================== */
+
+@media (max-width: 650px) {
+
+  .hero {
+    min-height: auto;
+    padding: 55px 22px 45px;
+  }
+
+  .hero h1 {
+    font-size: clamp(38px, 10vw, 48px);
+  }
+
+  .hero-descricao {
+    font-size: 15px;
+  }
+
+  .hero-acoes {
+    width: 100%;
+    align-items: stretch;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .hero-acoes .botao {
+    width: 100%;
+  }
+
+  .hero-visual {
+    min-height: 410px;
+    margin-top: 15px;
+    padding: 20px 5px;
+  }
+
+  .hero-visual::before {
+    width: 300px;
+    height: 300px;
+  }
+
+  .ilha-sol {
+    width: 65px;
+    height: 65px;
+    top: 15px;
+    right: 8%;
+  }
+
+  .ilha-mapa {
+    width: min(100%, 330px);
+    padding: 8px 8px 14px;
+    border-radius: 20px;
+    box-shadow: 6px 6px 0 #392052;
+  }
+
+  .ilha-mapa-titulo {
+    font-size: 19px;
+  }
+
+  .ilha-mapa-legenda {
+    font-size: 8px;
+  }
+
+  .ilha-pessoas {
+    gap: 9px;
+  }
+
+  .ilha-pessoa {
+    width: 48px;
+    height: 48px;
+    font-size: 25px;
+    box-shadow: 3px 3px 0 #392052;
+  }
+
+  .ilha-apoio {
+    width: min(310px, 95%);
+    padding: 12px 14px;
+  }
+
+  .ilha-apoio strong {
+    font-size: 12px;
+  }
+
+  .ilha-apoio small {
+    font-size: 10px;
+  }
+
+  .hero-adesivo-um {
+    top: 8px;
+    left: 0;
+    width: 40px;
+    height: 40px;
+    font-size: 23px;
+  }
+
+  .hero-adesivo-dois {
+    right: 0;
+    bottom: 35px;
+    width: 40px;
+    height: 40px;
+    font-size: 24px;
+  }
+
+  .hero-adesivo-tres {
+    top: 0;
+    right: 0;
+    padding: 8px 10px;
+    font-size: 11px;
+  }
+
+  .secao-ilha {
+    padding: 65px 22px;
+    gap: 30px;
+  }
+
+  .ilha-conteudo h2 {
+    font-size: 34px;
+  }
+
+  .ilha-conteudo > p {
+    font-size: 13px;
+  }
+
+  .ilha-local-tag {
+    font-size: 10px;
+  }
+
+  .ilha-beneficios {
+    gap: 13px;
+  }
+
+  .ilha-beneficio {
+    min-height: 170px;
+    padding: 16px;
+    box-shadow: 4px 4px 0 #392052;
+  }
+
+  .ilha-beneficio > span {
+    font-size: 28px;
+    margin-bottom: 12px;
+  }
+
+  .ilha-beneficio h3 {
+    font-size: 15px;
+  }
+
+  .ilha-beneficio p {
+    font-size: 11px;
+  }
+
+  .secao-categorias,
+  .secao-destaques {
+    padding: 65px 20px;
+  }
+
+  .titulo-secao {
+    margin-bottom: 35px;
+  }
+
+  .titulo-secao h2 {
+    font-size: 30px;
+  }
+
+  .titulo-secao p {
+    font-size: 14px;
+  }
+
+  .grade-categorias {
+    gap: 16px;
+  }
+
+  .card-categoria {
+    min-height: 180px;
+    padding: 20px;
+  }
+
+  .card-categoria h3 {
+    font-size: 18px;
+  }
+
+  .grade-negocios {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .negocio-imagem {
+    min-height: 155px;
+  }
+
+  .negocio-conteudo {
+    padding: 22px;
+  }
+
+  .negocio-conteudo h3 {
+    font-size: 20px;
+  }
+
+  .secao-cadastro {
+    padding: 70px 22px;
+  }
+
+  .cadastro-conteudo h2 {
+    font-size: 36px;
+  }
+
+  .cadastro-conteudo p {
+    font-size: 14px;
+  }
+
+  .botao-cadastro {
+    width: 100%;
+    padding: 14px 18px;
+    font-size: 13px;
+  }
+
+  .rodape {
+    padding: 50px 25px 22px;
+  }
+
+  .rodape-conteudo {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    padding-bottom: 35px;
+  }
+
+  .rodape-final {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+
+/* =====================================================
+   13. CELULARES PEQUENOS
+===================================================== */
+
+@media (max-width: 380px) {
+
+  .hero h1 {
+    font-size: 36px;
+  }
+
+  .hero-visual {
+    min-height: 370px;
+  }
+
+  .ilha-beneficios {
+    grid-template-columns: 1fr;
+  }
+
+  .ilha-beneficio {
+    min-height: auto;
+  }
+
+  .ilha-pessoa {
+    width: 43px;
+    height: 43px;
+    font-size: 22px;
+  }
+
+  .grade-categorias {
+    grid-template-columns: 1fr;
+  }
+
+  .cadastro-conteudo h2 {
+    font-size: 31px;
+  }
+}
+
+
+/* =====================================================
+   14. ACESSIBILIDADE — MOVIMENTO REDUZIDO
+===================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .pagina-inicial *,
+  .pagina-inicial *::before,
+  .pagina-inicial *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
