@@ -19,7 +19,7 @@ function RecuperarSenha() {
 
     try {
       const resposta = await fetch(
-        `${API_URL}/recuperacao-senha/redefinir`,
+        `${API_URL}/recuperacao-senha/solicitar`,
         {
           method: 'POST',
           headers: {
@@ -34,13 +34,13 @@ function RecuperarSenha() {
       if (!resposta.ok) {
         throw new Error(
           dados.mensagem ||
-            'N├úo foi poss├¡vel solicitar a recupera├º├úo.'
+            'Não foi possível solicitar a recuperação.'
         );
       }
 
       setMensagem(
         dados.mensagem ||
-          'Se o e-mail estiver cadastrado, voc├¬ receber├í instru├º├Áes para recuperar sua senha.'
+          'Se o e-mail estiver cadastrado, você receberá instruções para recuperar sua senha.'
       );
 
     } catch (error) {
@@ -55,38 +55,33 @@ function RecuperarSenha() {
 
   return (
     <section className="pagina-recuperar-senha">
-
       <div className="conteudo-recuperacao">
 
-        {/* LADO VISUAL */}
-
         <div className="visual-recuperacao">
-
           <span className="etiqueta-recuperacao">
-            Ô£│ ACESSO ├Ç SUA CONTA
+            ✨ ACESSO À SUA CONTA
           </span>
 
           <h1>
-            Todo recome├ºo
-            <span> come├ºa com</span>
+            Todo recomeço
+            <span> começa com</span>
             <strong> uma nova senha!</strong>
           </h1>
 
           <p className="texto-visual-recuperacao">
-            Sua jornada no Plural├¬ continua.
+            Sua jornada no Pluralê continua.
             Recupere seu acesso e volte a descobrir
-            pequenos neg├│cios e grandes possibilidades.
+            pequenos negócios e grandes possibilidades.
           </p>
 
           <div className="elementos-recuperacao">
-
             <div className="forma-recuperacao forma-roxa">
-              Ô£ª
+              ✦
             </div>
 
             <div className="cartao-recuperacao-decorativo">
-              <span>Plural├¬!</span>
-              <strong>Seu espa├ºo continua aqui. ­ƒÆ£</strong>
+              <span>Pluralê!</span>
+              <strong>Seu espaço continua aqui. 💜</strong>
             </div>
 
             <div className="forma-recuperacao forma-rosa">
@@ -94,34 +89,28 @@ function RecuperarSenha() {
             </div>
 
             <div className="forma-recuperacao forma-verde">
-              ÔÖÑ
+              ✨
             </div>
-
           </div>
 
           <span className="assinatura-recuperacao">
-            Ô£ª Pequenos neg├│cios, grandes possibilidades!
+            ✦ Pequenos negócios, grandes possibilidades!
           </span>
-
         </div>
 
-        {/* FORMUL├üRIO */}
-
         <div className="card-recuperar-senha">
-
           <span className="selo-formulario-recuperacao">
-            PLURAL├è
+            PLURALÊ
           </span>
 
           <h2>Esqueceu sua senha?</h2>
 
           <p>
             Acontece! Informe seu e-mail cadastrado
-            para receber as instru├º├Áes de recupera├º├úo.
+            para receber as instruções de recuperação.
           </p>
 
           <form onSubmit={handleSubmit}>
-
             <label htmlFor="email-recuperacao">
               Seu e-mail
             </label>
@@ -139,9 +128,8 @@ function RecuperarSenha() {
             <button type="submit" disabled={carregando}>
               {carregando
                 ? 'Enviando...'
-                : 'Recuperar minha senha Ôåù'}
+                : 'Recuperar minha senha →'}
             </button>
-
           </form>
 
           {mensagem && (
@@ -157,13 +145,11 @@ function RecuperarSenha() {
           )}
 
           <Link to="/login" className="voltar-login">
-            ÔåÉ Voltar para o login
+            ← Voltar para o login
           </Link>
-
         </div>
 
       </div>
-
     </section>
   );
 }
