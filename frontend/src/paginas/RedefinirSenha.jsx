@@ -1,7 +1,8 @@
-import { useState } from 'react';
+﻿import { useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 
 import './RedefinirSenha.css';
+import API_URL from '../servicos/api';
 
 function RedefinirSenha() {
   const [searchParams] = useSearchParams();
@@ -20,7 +21,7 @@ function RedefinirSenha() {
     setErro('');
 
     if (!token) {
-      setErro('Link de recuperação inválido ou sem token.');
+      setErro('Link de recupera├º├úo inv├ílido ou sem token.');
       return;
     }
 
@@ -30,7 +31,7 @@ function RedefinirSenha() {
     }
 
     if (novaSenha !== confirmarSenha) {
-      setErro('As senhas informadas não são iguais.');
+      setErro('As senhas informadas n├úo s├úo iguais.');
       return;
     }
 
@@ -38,7 +39,7 @@ function RedefinirSenha() {
 
     try {
       const resposta = await fetch(
-        'http://localhost:8080/api/recuperacao-senha/redefinir',
+        `${API_URL}/recuperacao-senha/redefinir`,
         {
           method: 'POST',
           headers: {
@@ -55,7 +56,7 @@ function RedefinirSenha() {
 
       if (!resposta.ok) {
         throw new Error(
-          dados.mensagem || 'Não foi possível redefinir sua senha.'
+          dados.mensagem || 'N├úo foi poss├¡vel redefinir sua senha.'
         );
       }
 
@@ -83,7 +84,7 @@ function RedefinirSenha() {
         <div className="visual-redefinicao">
 
           <span className="etiqueta-redefinicao">
-            ✳ SUA JORNADA CONTINUA
+            Ô£│ SUA JORNADA CONTINUA
           </span>
 
           <h1>
@@ -92,20 +93,20 @@ function RedefinirSenha() {
           </h1>
 
           <p className="texto-visual-redefinicao">
-            Está quase tudo pronto! Crie uma nova senha
+            Est├í quase tudo pronto! Crie uma nova senha
             e volte a fazer parte dessa comunidade que
-            valoriza talentos, histórias e pequenos negócios.
+            valoriza talentos, hist├│rias e pequenos neg├│cios.
           </p>
 
           <div className="elementos-redefinicao">
 
             <div className="forma-redefinicao forma-roxa">
-              ✦
+              Ô£ª
             </div>
 
             <div className="cartao-redefinicao-decorativo">
-              <span>PLURALÊ!</span>
-              <strong>Seu próximo capítulo começa aqui. 💜</strong>
+              <span>PLURAL├è!</span>
+              <strong>Seu pr├│ximo cap├¡tulo come├ºa aqui. ­ƒÆ£</strong>
             </div>
 
             <div className="forma-redefinicao forma-rosa">
@@ -113,30 +114,30 @@ function RedefinirSenha() {
             </div>
 
             <div className="forma-redefinicao forma-verde">
-              ♥
+              ÔÖÑ
             </div>
 
           </div>
 
           <span className="assinatura-redefinicao">
-            ✦ Pequenos negócios, grandes possibilidades!
+            Ô£ª Pequenos neg├│cios, grandes possibilidades!
           </span>
 
         </div>
 
-        {/* FORMULÁRIO */}
+        {/* FORMUL├üRIO */}
 
         <div className="card-redefinir-senha">
 
           <span className="selo-redefinicao">
-            PLURALÊ
+            PLURAL├è
           </span>
 
           <h2>Crie uma nova senha</h2>
 
           <p>
             Escolha uma senha segura para voltar
-            a acessar sua conta no Pluralê.
+            a acessar sua conta no Plural├¬.
           </p>
 
           {!mensagem && (
@@ -179,7 +180,7 @@ function RedefinirSenha() {
               </span>
 
               <button type="submit" disabled={carregando}>
-                {carregando ? 'Salvando...' : 'Salvar nova senha ↗'}
+                {carregando ? 'Salvando...' : 'Salvar nova senha Ôåù'}
               </button>
 
             </form>
@@ -198,7 +199,7 @@ function RedefinirSenha() {
           )}
 
           <Link to="/login" className="voltar-login-redefinicao">
-            ← Voltar para o login
+            ÔåÉ Voltar para o login
           </Link>
 
         </div>

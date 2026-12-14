@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import './CadastroUsuario.css';
+import API_URL from '../servicos/api';
 
 function CadastroUsuario() {
   const [nome, setNome] = useState('');
@@ -28,7 +29,7 @@ function CadastroUsuario() {
 
     try {
       const resposta = await fetch(
-        'http://localhost:8080/api/usuarios/cadastro',
+        `${API_URL}/usuarios/cadastro`,
         {
           method: 'POST',
           headers: {
