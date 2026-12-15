@@ -94,7 +94,8 @@
 }
 
 .botao-salvar-conta:disabled,
-.botao-alterar-senha:disabled {
+.botao-alterar-senha:disabled,
+.botao-excluir-conta:disabled {
   opacity: 0.65;
   cursor: not-allowed;
   transform: none;
@@ -151,6 +152,13 @@
 
 .senha-conta {
   background: #DCC2FF;
+}
+
+.exclusao-conta {
+  grid-column: 1 / -1;
+  background: #FFF0E8;
+  border-color: #7A2445;
+  box-shadow: 6px 6px 0 #7A2445;
 }
 
 .titulo-card-conta {
@@ -237,6 +245,52 @@
   margin-top: 7px;
 }
 
+/* EXCLUSÃO DE CONTA */
+
+.exclusao-conta > p {
+  max-width: 850px;
+  margin: 0 0 22px;
+  color: #65586E;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.exclusao-conta .titulo-card-conta h2 {
+  color: #7A2445;
+}
+
+.exclusao-conta .icone-conta {
+  border-color: #7A2445;
+  box-shadow: 4px 4px 0 #7A2445;
+}
+
+.exclusao-conta form {
+  max-width: 520px;
+}
+
+.botao-excluir-conta {
+  width: 100%;
+  min-height: 48px;
+  margin-top: 7px;
+  padding: 12px 22px;
+  border: 2px solid #7A2445;
+  border-radius: 12px;
+  background: #7A2445;
+  color: #FFFFFF;
+  font-family: var(--fonte-textos, 'Inter', sans-serif);
+  font-size: 13px;
+  font-weight: 900;
+  cursor: pointer;
+  box-shadow: 4px 4px 0 #392052;
+  transition: 0.25s ease;
+}
+
+.botao-excluir-conta:hover:not(:disabled) {
+  transform: translate(-2px, -3px);
+  background: #A52F5B;
+  box-shadow: 6px 6px 0 #392052;
+}
+
 /* RESPONSIVIDADE */
 
 @media (max-width: 950px) {
@@ -246,6 +300,10 @@
 
   .conteudo-minha-conta {
     grid-template-columns: 1fr;
+  }
+
+  .exclusao-conta {
+    grid-column: auto;
   }
 }
 
@@ -282,6 +340,10 @@
 
   .titulo-card-conta h2 {
     font-size: 20px;
+  }
+
+  .exclusao-conta {
+    box-shadow: 5px 5px 0 #7A2445;
   }
 }
 

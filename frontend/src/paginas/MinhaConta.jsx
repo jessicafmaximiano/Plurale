@@ -19,9 +19,12 @@ function MinhaConta() {
   const [novaSenha, setNovaSenha] = useState('');
   const [confirmarSenha, setConfirmarSenha] = useState('');
 
+  const [senhaExclusao, setSenhaExclusao] = useState('');
+
   const [carregando, setCarregando] = useState(true);
   const [salvandoDados, setSalvandoDados] = useState(false);
   const [alterandoSenha, setAlterandoSenha] = useState(false);
+  const [excluindoConta, setExcluindoConta] = useState(false);
 
   const [mensagem, setMensagem] = useState('');
   const [tipoMensagem, setTipoMensagem] = useState('');
@@ -180,6 +183,65 @@ function MinhaConta() {
 
     } finally {
       setAlterandoSenha(false);
+    }
+  }
+
+  async function excluirConta(evento) {
+    evento.preventDefault();
+
+    setMensagem('');
+
+    if (!senhaExclusao.trim()) {
+      exibirMensagem('Informe sua senha atual para continuar.', 'erro');
+      return;
+    }
+
+    const confirmou = window.confirm(
+      'Tem certeza de que deseja excluir sua conta do Pluralê? Essa ação desativará seu acesso e não poderá ser desfeita por esta tela.'
+    );
+
+    if (!confirmou) {
+      return;
+    }
+
+    try {
+      setExcluindoConta(true);
+
+      const resposta = await fetch(`${API_URL}/usuarios/me`, {
+        method: 'DELETE',
+        headers: {
+          'Content-Type': 'application/json',
+          Authorization: `Bearer ${token}`
+        },
+        body: JSON.stringify({
+          senhaAtual: senhaExclusao
+        })
+      });
+
+      const resultado = await resposta.json().catch(() => null);
+
+      if (!resposta.ok) {
+        throw new Error(
+          typeof resultado === 'string'
+            ? resultado
+            : resultado?.message || 'Não foi possível excluir sua conta.'
+        );
+      }
+
+      sessionStorage.removeItem('token');
+      sessionStorage.removeItem('usuario');
+
+      window.alert(
+        'Sua conta foi desativada com sucesso. Agradecemos por ter feito parte do Pluralê!'
+      );
+
+      navigate('/', { replace: true });
+
+    } catch (erro) {
+      exibirMensagem(erro.message, 'erro');
+
+    } finally {
+      setExcluindoConta(false);
     }
   }
 
@@ -351,6 +413,51 @@ function MinhaConta() {
               disabled={alterandoSenha}
             >
               {alterandoSenha ? 'Alterando...' : 'Alterar senha'}
+            </button>
+
+          </form>
+        </article>
+
+        <article className="card-minha-conta exclusao-conta">
+
+          <div className="titulo-card-conta">
+            <span className="icone-conta">⚠️</span>
+
+            <div>
+              <h2>Excluir minha conta</h2>
+              <p>Desative sua conta e encerre seu acesso ao Pluralê.</p>
+            </div>
+          </div>
+
+          <p>
+            Ao confirmar, sua conta será desativada e você perderá o acesso.
+            Seus negócios e dados relacionados serão preservados no sistema,
+            mas deixarão de aparecer na vitrine pública.
+          </p>
+
+          <form onSubmit={excluirConta}>
+
+            <div className="campo-conta">
+              <label htmlFor="senhaExclusao">
+                Confirme sua senha atual
+              </label>
+
+              <input
+                id="senhaExclusao"
+                type="password"
+                value={senhaExclusao}
+                onChange={(evento) => setSenhaExclusao(evento.target.value)}
+                autoComplete="current-password"
+                required
+              />
+            </div>
+
+            <button
+              type="submit"
+              className="botao-excluir-conta"
+              disabled={excluindoConta}
+            >
+              {excluindoConta ? 'Desativando conta...' : 'Excluir minha conta'}
             </button>
 
           </form>

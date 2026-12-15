@@ -171,7 +171,6 @@ public class UsuarioController {
 
         Usuario usuario = resultado.get();
 
-        // Confere se a senha atual está correta.
         if (!passwordEncoder.matches(
                 dados.senhaAtual(),
                 usuario.getSenhaHash())) {
@@ -188,7 +187,6 @@ public class UsuarioController {
                     .body("A nova senha deve ser diferente da senha atual.");
         }
 
-        // Armazena somente a nova senha criptografada.
         usuario.setSenhaHash(
                 passwordEncoder.encode(dados.novaSenha())
         );
@@ -197,6 +195,50 @@ public class UsuarioController {
 
         return ResponseEntity.ok(
                 "Senha alterada com sucesso."
+        );
+    }
+
+    // =====================================================
+    // EXCLUIR MINHA CONTA
+    // =====================================================
+
+    @DeleteMapping("/me")
+    public ResponseEntity<?> excluirMinhaConta(
+            @AuthenticationPrincipal Jwt jwt,
+            @Valid @RequestBody DadosExclusaoConta dados) {
+
+        Long usuarioId = Long.parseLong(jwt.getSubject());
+
+        Optional<Usuario> resultado =
+                usuarioRepository.findById(usuarioId);
+
+        if (resultado.isEmpty()) {
+            return ResponseEntity.status(HttpStatus.NOT_FOUND)
+                    .body("Usuário não encontrado.");
+        }
+
+        Usuario usuario = resultado.get();
+
+        if (!Boolean.TRUE.equals(usuario.getAtivo())) {
+            return ResponseEntity.status(HttpStatus.FORBIDDEN)
+                    .body("Esta conta já está desativada.");
+        }
+
+        if (!passwordEncoder.matches(
+                dados.senhaAtual(),
+                usuario.getSenhaHash())) {
+
+            return ResponseEntity.status(HttpStatus.BAD_REQUEST)
+                    .body("A senha atual informada está incorreta.");
+        }
+
+        // Desativa a conta sem apagar os dados relacionados.
+        usuario.setAtivo(false);
+
+        usuarioRepository.save(usuario);
+
+        return ResponseEntity.ok(
+                "Conta desativada com sucesso."
         );
     }
 
@@ -242,6 +284,13 @@ public class UsuarioController {
             @NotBlank(message = "Informe a nova senha.")
             @Size(min = 8, max = 72, message = "A nova senha deve ter entre 8 e 72 caracteres.")
             String novaSenha
+
+    ) {}
+
+    public record DadosExclusaoConta(
+
+            @NotBlank(message = "Informe sua senha atual para excluir a conta.")
+            String senhaAtual
 
     ) {}
 

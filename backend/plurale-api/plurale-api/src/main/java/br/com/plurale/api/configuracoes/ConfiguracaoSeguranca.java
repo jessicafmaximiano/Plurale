@@ -6,6 +6,9 @@ import java.util.List;
 import javax.crypto.SecretKey;
 import javax.crypto.spec.SecretKeySpec;
 
+import br.com.plurale.api.entidades.Usuario;
+import br.com.plurale.api.repositories.UsuarioRepository;
+
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
@@ -19,9 +22,15 @@ import org.springframework.security.config.annotation.web.builders.HttpSecurity;
 import org.springframework.security.config.http.SessionCreationPolicy;
 import org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder;
 import org.springframework.security.crypto.password.PasswordEncoder;
+import org.springframework.security.oauth2.core.OAuth2Error;
+import org.springframework.security.oauth2.core.OAuth2TokenValidator;
+import org.springframework.security.oauth2.core.OAuth2TokenValidatorResult;
 import org.springframework.security.oauth2.jose.jws.MacAlgorithm;
+import org.springframework.security.oauth2.jwt.Jwt;
 import org.springframework.security.oauth2.jwt.JwtDecoder;
+import org.springframework.security.oauth2.jwt.JwtValidators;
 import org.springframework.security.oauth2.jwt.NimbusJwtDecoder;
+import org.springframework.security.oauth2.core.DelegatingOAuth2TokenValidator;
 import org.springframework.security.web.SecurityFilterChain;
 
 @Configuration
@@ -32,7 +41,10 @@ public class ConfiguracaoSeguranca {
         return new BCryptPasswordEncoder();
     }
 
-    // Configuração CORS para React local e publicado
+    // =====================================================
+    // CORS
+    // =====================================================
+
     @Bean
     public CorsConfigurationSource corsConfigurationSource() {
 
@@ -63,9 +75,14 @@ public class ConfiguracaoSeguranca {
         return origem;
     }
 
+    // =====================================================
+    // VALIDAÇÃO DO JWT E SITUAÇÃO DA CONTA
+    // =====================================================
+
     @Bean
     public JwtDecoder jwtDecoder(
-            @Value("${plurale.jwt.secret}") String segredo) {
+            @Value("${plurale.jwt.secret}") String segredo,
+            UsuarioRepository usuarioRepository) {
 
         byte[] chaveBytes = Base64.getDecoder().decode(segredo);
 
@@ -74,11 +91,55 @@ public class ConfiguracaoSeguranca {
                 "HmacSHA256"
         );
 
-        return NimbusJwtDecoder
+        OAuth2TokenValidator<Jwt> validadorConta = jwt -> {
+
+            try {
+                Long usuarioId = Long.valueOf(jwt.getSubject());
+
+                return usuarioRepository.findById(usuarioId)
+                        .filter(usuario ->
+                                Boolean.TRUE.equals(usuario.getAtivo()))
+                        .map(usuario ->
+                                OAuth2TokenValidatorResult.success())
+                        .orElseGet(() ->
+                                OAuth2TokenValidatorResult.failure(
+                                        new OAuth2Error(
+                                                "invalid_token",
+                                                "Conta inexistente ou desativada.",
+                                                null
+                                        )
+                                ));
+
+            } catch (NumberFormatException erro) {
+
+                return OAuth2TokenValidatorResult.failure(
+                        new OAuth2Error(
+                                "invalid_token",
+                                "Identificação do usuário inválida.",
+                                null
+                        )
+                );
+            }
+        };
+
+        NimbusJwtDecoder decoder = NimbusJwtDecoder
                 .withSecretKey(chave)
                 .macAlgorithm(MacAlgorithm.HS256)
                 .build();
+
+        decoder.setJwtValidator(
+                new DelegatingOAuth2TokenValidator<>(
+                        JwtValidators.createDefault(),
+                        validadorConta
+                )
+        );
+
+        return decoder;
     }
+
+    // =====================================================
+    // CONFIGURAÇÃO DE ACESSO
+    // =====================================================
 
     @Bean
     public SecurityFilterChain configurarAcesso(HttpSecurity http)

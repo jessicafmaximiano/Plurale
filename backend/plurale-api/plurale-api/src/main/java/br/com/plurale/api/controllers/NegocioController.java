@@ -54,13 +54,13 @@ public class NegocioController {
         this.servicoImagemNegocio = servicoImagemNegocio;
     }
 
-    // Lista todos os negócios ativos da vitrine pública
+    // Lista negócios ativos de empreendedores com contas ativas
     @GetMapping
     @Transactional(readOnly = true)
     public ResponseEntity<List<DadosNegocioPublico>> listar() {
 
         List<DadosNegocioPublico> negocios =
-                negocioRepository.findByAtivoTrue()
+                negocioRepository.findByAtivoTrueAndUsuario_AtivoTrue()
                         .stream()
                         .map(this::converterParaPublico)
                         .toList();

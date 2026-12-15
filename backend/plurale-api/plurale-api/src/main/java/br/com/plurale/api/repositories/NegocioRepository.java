@@ -11,7 +11,10 @@ import java.util.Optional;
 @Repository
 public interface NegocioRepository extends JpaRepository<Negocio, Long> {
 
-    // Lista todos os negócios ativos da vitrine pública
+    // Lista negócios ativos de empreendedores com contas ativas
+    List<Negocio> findByAtivoTrueAndUsuario_AtivoTrue();
+
+    // Lista todos os negócios ativos
     List<Negocio> findByAtivoTrue();
 
     // Busca negócios por categoria
